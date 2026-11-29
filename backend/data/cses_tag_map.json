@@ -1,0 +1,19 @@
+{
+  "_comment": "CSES section -> Codeforces tags. Sections not listed here get tags only from cses_problem_tags.json.",
+  "Introductory Problems": ["implementation", "brute force", "constructive algorithms", "math"],
+  "Sorting and Searching": ["sortings", "binary search", "two pointers", "greedy"],
+  "Dynamic Programming": ["dp"],
+  "Graph Algorithms": ["graphs", "dfs and similar", "shortest paths", "dsu"],
+  "Range Queries": ["data structures"],
+  "Tree Algorithms": ["trees", "dfs and similar"],
+  "Mathematics": ["math", "number theory", "combinatorics"],
+  "String Algorithms": ["strings", "hashing"],
+  "Geometry": ["geometry"],
+  "Advanced Techniques": ["data structures", "divide and conquer", "bitmasks"],
+  "Sliding Window Problems": ["two pointers", "data structures"],
+  "Interactive Problems": ["interactive", "binary search"],
+  "Bitwise Operations": ["bitmasks"],
+  "Construction Problems": ["constructive algorithms"],
+  "Advanced Graph Problems": ["graphs", "flows", "shortest paths"],
+  "Counting Problems": ["combinatorics", "dp"]
+}

@@ -1,0 +1,3606 @@
+{
+ "fetched_at": "2026-11-26T19:32:57",
+ "source": "https://cses.fi/problemset/",
+ "problems": [
+  {
+   "id": "1068",
+   "title": "Weird Algorithm",
+   "url": "https://cses.fi/problemset/task/1068",
+   "section": "Introductory Problems",
+   "solvers": 185014,
+   "attempts": 193121,
+   "estimated_rating": 800
+  },
+  {
+   "id": "1083",
+   "title": "Missing Number",
+   "url": "https://cses.fi/problemset/task/1083",
+   "section": "Introductory Problems",
+   "solvers": 159601,
+   "attempts": 166721,
+   "estimated_rating": 900
+  },
+  {
+   "id": "1069",
+   "title": "Repetitions",
+   "url": "https://cses.fi/problemset/task/1069",
+   "section": "Introductory Problems",
+   "solvers": 138545,
+   "attempts": 143680,
+   "estimated_rating": 1000
+  },
+  {
+   "id": "1094",
+   "title": "Increasing Array",
+   "url": "https://cses.fi/problemset/task/1094",
+   "section": "Introductory Problems",
+   "solvers": 130707,
+   "attempts": 134985,
+   "estimated_rating": 1000
+  },
+  {
+   "id": "1070",
+   "title": "Permutations",
+   "url": "https://cses.fi/problemset/task/1070",
+   "section": "Introductory Problems",
+   "solvers": 114142,
+   "attempts": 117392,
+   "estimated_rating": 1100
+  },
+  {
+   "id": "1071",
+   "title": "Number Spiral",
+   "url": "https://cses.fi/problemset/task/1071",
+   "section": "Introductory Problems",
+   "solvers": 81251,
+   "attempts": 87987,
+   "estimated_rating": 1200
+  },
+  {
+   "id": "1072",
+   "title": "Two Knights",
+   "url": "https://cses.fi/problemset/task/1072",
+   "section": "Introductory Problems",
+   "solvers": 62733,
+   "attempts": 64546,
+   "estimated_rating": 1600
+  },
+  {
+   "id": "1092",
+   "title": "Two Sets",
+   "url": "https://cses.fi/problemset/task/1092",
+   "section": "Introductory Problems",
+   "solvers": 68165,
+   "attempts": 72852,
+   "estimated_rating": 1400
+  },
+  {
+   "id": "1617",
+   "title": "Bit Strings",
+   "url": "https://cses.fi/problemset/task/1617",
+   "section": "Introductory Problems",
+   "solvers": 77373,
+   "attempts": 81375,
+   "estimated_rating": 1300
+  },
+  {
+   "id": "1618",
+   "title": "Trailing Zeros",
+   "url": "https://cses.fi/problemset/task/1618",
+   "section": "Introductory Problems",
+   "solvers": 71573,
+   "attempts": 75870,
+   "estimated_rating": 1300
+  },
+  {
+   "id": "1754",
+   "title": "Coin Piles",
+   "url": "https://cses.fi/problemset/task/1754",
+   "section": "Introductory Problems",
+   "solvers": 63789,
+   "attempts": 69320,
+   "estimated_rating": 1500
+  },
+  {
+   "id": "1755",
+   "title": "Palindrome Reorder",
+   "url": "https://cses.fi/problemset/task/1755",
+   "section": "Introductory Problems",
+   "solvers": 59397,
+   "attempts": 62417,
+   "estimated_rating": 1700
+  },
+  {
+   "id": "2205",
+   "title": "Gray Code",
+   "url": "https://cses.fi/problemset/task/2205",
+   "section": "Introductory Problems",
+   "solvers": 40723,
+   "attempts": 45330,
+   "estimated_rating": 1900
+  },
+  {
+   "id": "2165",
+   "title": "Tower of Hanoi",
+   "url": "https://cses.fi/problemset/task/2165",
+   "section": "Introductory Problems",
+   "solvers": 38051,
+   "attempts": 39482,
+   "estimated_rating": 2000
+  },
+  {
+   "id": "1622",
+   "title": "Creating Strings",
+   "url": "https://cses.fi/problemset/task/1622",
+   "section": "Introductory Problems",
+   "solvers": 50088,
+   "attempts": 51281,
+   "estimated_rating": 1800
+  },
+  {
+   "id": "1623",
+   "title": "Apple Division",
+   "url": "https://cses.fi/problemset/task/1623",
+   "section": "Introductory Problems",
+   "solvers": 51048,
+   "attempts": 57071,
+   "estimated_rating": 1700
+  },
+  {
+   "id": "1624",
+   "title": "Chessboard and Queens",
+   "url": "https://cses.fi/problemset/task/1624",
+   "section": "Introductory Problems",
+   "solvers": 31066,
+   "attempts": 31581,
+   "estimated_rating": 2100
+  },
+  {
+   "id": "3399",
+   "title": "Raab Game I",
+   "url": "https://cses.fi/problemset/task/3399",
+   "section": "Introductory Problems",
+   "solvers": 8757,
+   "attempts": 9740,
+   "estimated_rating": 2300
+  },
+  {
+   "id": "3419",
+   "title": "Mex Grid Construction",
+   "url": "https://cses.fi/problemset/task/3419",
+   "section": "Introductory Problems",
+   "solvers": 8447,
+   "attempts": 8847,
+   "estimated_rating": 2400
+  },
+  {
+   "id": "3217",
+   "title": "Knight Moves Grid",
+   "url": "https://cses.fi/problemset/task/3217",
+   "section": "Introductory Problems",
+   "solvers": 8533,
+   "attempts": 8726,
+   "estimated_rating": 2400
+  },
+  {
+   "id": "3311",
+   "title": "Grid Coloring I",
+   "url": "https://cses.fi/problemset/task/3311",
+   "section": "Introductory Problems",
+   "solvers": 7205,
+   "attempts": 7448,
+   "estimated_rating": 2500
+  },
+  {
+   "id": "2431",
+   "title": "Digit Queries",
+   "url": "https://cses.fi/problemset/task/2431",
+   "section": "Introductory Problems",
+   "solvers": 21730,
+   "attempts": 24784,
+   "estimated_rating": 2100
+  },
+  {
+   "id": "1743",
+   "title": "String Reorder",
+   "url": "https://cses.fi/problemset/task/1743",
+   "section": "Introductory Problems",
+   "solvers": 6357,
+   "attempts": 7241,
+   "estimated_rating": 2600
+  },
+  {
+   "id": "1625",
+   "title": "Grid Path Description",
+   "url": "https://cses.fi/problemset/task/1625",
+   "section": "Introductory Problems",
+   "solvers": 12221,
+   "attempts": 15549,
+   "estimated_rating": 2200
+  },
+  {
+   "id": "1621",
+   "title": "Distinct Numbers",
+   "url": "https://cses.fi/problemset/task/1621",
+   "section": "Sorting and Searching",
+   "solvers": 92073,
+   "attempts": 98967,
+   "estimated_rating": 800
+  },
+  {
+   "id": "1084",
+   "title": "Apartments",
+   "url": "https://cses.fi/problemset/task/1084",
+   "section": "Sorting and Searching",
+   "solvers": 69084,
+   "attempts": 75796,
+   "estimated_rating": 900
+  },
+  {
+   "id": "1090",
+   "title": "Ferris Wheel",
+   "url": "https://cses.fi/problemset/task/1090",
+   "section": "Sorting and Searching",
+   "solvers": 66793,
+   "attempts": 71441,
+   "estimated_rating": 900
+  },
+  {
+   "id": "1091",
+   "title": "Concert Tickets",
+   "url": "https://cses.fi/problemset/task/1091",
+   "section": "Sorting and Searching",
+   "solvers": 53503,
+   "attempts": 61519,
+   "estimated_rating": 1100
+  },
+  {
+   "id": "1619",
+   "title": "Restaurant Customers",
+   "url": "https://cses.fi/problemset/task/1619",
+   "section": "Sorting and Searching",
+   "solvers": 54328,
+   "attempts": 58255,
+   "estimated_rating": 1100
+  },
+  {
+   "id": "1629",
+   "title": "Movie Festival",
+   "url": "https://cses.fi/problemset/task/1629",
+   "section": "Sorting and Searching",
+   "solvers": 52922,
+   "attempts": 55734,
+   "estimated_rating": 1200
+  },
+  {
+   "id": "1640",
+   "title": "Sum of Two Values",
+   "url": "https://cses.fi/problemset/task/1640",
+   "section": "Sorting and Searching",
+   "solvers": 61378,
+   "attempts": 68069,
+   "estimated_rating": 1000
+  },
+  {
+   "id": "1643",
+   "title": "Maximum Subarray Sum",
+   "url": "https://cses.fi/problemset/task/1643",
+   "section": "Sorting and Searching",
+   "solvers": 58130,
+   "attempts": 60475,
+   "estimated_rating": 1000
+  },
+  {
+   "id": "1074",
+   "title": "Stick Lengths",
+   "url": "https://cses.fi/problemset/task/1074",
+   "section": "Sorting and Searching",
+   "solvers": 52095,
+   "attempts": 54284,
+   "estimated_rating": 1200
+  },
+  {
+   "id": "2183",
+   "title": "Missing Coin Sum",
+   "url": "https://cses.fi/problemset/task/2183",
+   "section": "Sorting and Searching",
+   "solvers": 39909,
+   "attempts": 41234,
+   "estimated_rating": 1400
+  },
+  {
+   "id": "2216",
+   "title": "Collecting Numbers",
+   "url": "https://cses.fi/problemset/task/2216",
+   "section": "Sorting and Searching",
+   "solvers": 40808,
+   "attempts": 43403,
+   "estimated_rating": 1300
+  },
+  {
+   "id": "2217",
+   "title": "Collecting Numbers II",
+   "url": "https://cses.fi/problemset/task/2217",
+   "section": "Sorting and Searching",
+   "solvers": 18139,
+   "attempts": 22440,
+   "estimated_rating": 2200
+  },
+  {
+   "id": "1141",
+   "title": "Playlist",
+   "url": "https://cses.fi/problemset/task/1141",
+   "section": "Sorting and Searching",
+   "solvers": 40923,
+   "attempts": 46193,
+   "estimated_rating": 1300
+  },
+  {
+   "id": "1073",
+   "title": "Towers",
+   "url": "https://cses.fi/problemset/task/1073",
+   "section": "Sorting and Searching",
+   "solvers": 40722,
+   "attempts": 43392,
+   "estimated_rating": 1400
+  },
+  {
+   "id": "1163",
+   "title": "Traffic Lights",
+   "url": "https://cses.fi/problemset/task/1163",
+   "section": "Sorting and Searching",
+   "solvers": 31689,
+   "attempts": 35144,
+   "estimated_rating": 1700
+  },
+  {
+   "id": "3420",
+   "title": "Distinct Values Subarrays",
+   "url": "https://cses.fi/problemset/task/3420",
+   "section": "Sorting and Searching",
+   "solvers": 11751,
+   "attempts": 13041,
+   "estimated_rating": 2500
+  },
+  {
+   "id": "3421",
+   "title": "Distinct Values Subsequences",
+   "url": "https://cses.fi/problemset/task/3421",
+   "section": "Sorting and Searching",
+   "solvers": 9052,
+   "attempts": 9802,
+   "estimated_rating": 2600
+  },
+  {
+   "id": "2162",
+   "title": "Josephus Problem I",
+   "url": "https://cses.fi/problemset/task/2162",
+   "section": "Sorting and Searching",
+   "solvers": 24836,
+   "attempts": 27066,
+   "estimated_rating": 2000
+  },
+  {
+   "id": "2163",
+   "title": "Josephus Problem II",
+   "url": "https://cses.fi/problemset/task/2163",
+   "section": "Sorting and Searching",
+   "solvers": 13476,
+   "attempts": 18456,
+   "estimated_rating": 2400
+  },
+  {
+   "id": "2168",
+   "title": "Nested Ranges Check",
+   "url": "https://cses.fi/problemset/task/2168",
+   "section": "Sorting and Searching",
+   "solvers": 14850,
+   "attempts": 16714,
+   "estimated_rating": 2300
+  },
+  {
+   "id": "2169",
+   "title": "Nested Ranges Count",
+   "url": "https://cses.fi/problemset/task/2169",
+   "section": "Sorting and Searching",
+   "solvers": 9960,
+   "attempts": 11581,
+   "estimated_rating": 2500
+  },
+  {
+   "id": "1164",
+   "title": "Room Allocation",
+   "url": "https://cses.fi/problemset/task/1164",
+   "section": "Sorting and Searching",
+   "solvers": 24167,
+   "attempts": 27402,
+   "estimated_rating": 2000
+  },
+  {
+   "id": "1620",
+   "title": "Factory Machines",
+   "url": "https://cses.fi/problemset/task/1620",
+   "section": "Sorting and Searching",
+   "solvers": 35440,
+   "attempts": 38158,
+   "estimated_rating": 1500
+  },
+  {
+   "id": "1630",
+   "title": "Tasks and Deadlines",
+   "url": "https://cses.fi/problemset/task/1630",
+   "section": "Sorting and Searching",
+   "solvers": 27974,
+   "attempts": 28496,
+   "estimated_rating": 1900
+  },
+  {
+   "id": "1631",
+   "title": "Reading Books",
+   "url": "https://cses.fi/problemset/task/1631",
+   "section": "Sorting and Searching",
+   "solvers": 22717,
+   "attempts": 24187,
+   "estimated_rating": 2100
+  },
+  {
+   "id": "1641",
+   "title": "Sum of Three Values",
+   "url": "https://cses.fi/problemset/task/1641",
+   "section": "Sorting and Searching",
+   "solvers": 32685,
+   "attempts": 35838,
+   "estimated_rating": 1600
+  },
+  {
+   "id": "1642",
+   "title": "Sum of Four Values",
+   "url": "https://cses.fi/problemset/task/1642",
+   "section": "Sorting and Searching",
+   "solvers": 20284,
+   "attempts": 22329,
+   "estimated_rating": 2100
+  },
+  {
+   "id": "1645",
+   "title": "Nearest Smaller Values",
+   "url": "https://cses.fi/problemset/task/1645",
+   "section": "Sorting and Searching",
+   "solvers": 27440,
+   "attempts": 28298,
+   "estimated_rating": 1900
+  },
+  {
+   "id": "1660",
+   "title": "Subarray Sums I",
+   "url": "https://cses.fi/problemset/task/1660",
+   "section": "Sorting and Searching",
+   "solvers": 36421,
+   "attempts": 38560,
+   "estimated_rating": 1500
+  },
+  {
+   "id": "1661",
+   "title": "Subarray Sums II",
+   "url": "https://cses.fi/problemset/task/1661",
+   "section": "Sorting and Searching",
+   "solvers": 33264,
+   "attempts": 38826,
+   "estimated_rating": 1600
+  },
+  {
+   "id": "1662",
+   "title": "Subarray Divisibility",
+   "url": "https://cses.fi/problemset/task/1662",
+   "section": "Sorting and Searching",
+   "solvers": 30001,
+   "attempts": 32408,
+   "estimated_rating": 1800
+  },
+  {
+   "id": "2428",
+   "title": "Distinct Values Subarrays II",
+   "url": "https://cses.fi/problemset/task/2428",
+   "section": "Sorting and Searching",
+   "solvers": 18300,
+   "attempts": 19832,
+   "estimated_rating": 2200
+  },
+  {
+   "id": "1085",
+   "title": "Array Division",
+   "url": "https://cses.fi/problemset/task/1085",
+   "section": "Sorting and Searching",
+   "solvers": 28421,
+   "attempts": 29765,
+   "estimated_rating": 1800
+  },
+  {
+   "id": "1632",
+   "title": "Movie Festival II",
+   "url": "https://cses.fi/problemset/task/1632",
+   "section": "Sorting and Searching",
+   "solvers": 15485,
+   "attempts": 18363,
+   "estimated_rating": 2300
+  },
+  {
+   "id": "1644",
+   "title": "Maximum Subarray Sum II",
+   "url": "https://cses.fi/problemset/task/1644",
+   "section": "Sorting and Searching",
+   "solvers": 14478,
+   "attempts": 17002,
+   "estimated_rating": 2400
+  },
+  {
+   "id": "1633",
+   "title": "Dice Combinations",
+   "url": "https://cses.fi/problemset/task/1633",
+   "section": "Dynamic Programming",
+   "solvers": 96661,
+   "attempts": 101941,
+   "estimated_rating": 800
+  },
+  {
+   "id": "1634",
+   "title": "Minimizing Coins",
+   "url": "https://cses.fi/problemset/task/1634",
+   "section": "Dynamic Programming",
+   "solvers": 83469,
+   "attempts": 89266,
+   "estimated_rating": 900
+  },
+  {
+   "id": "1635",
+   "title": "Coin Combinations I",
+   "url": "https://cses.fi/problemset/task/1635",
+   "section": "Dynamic Programming",
+   "solvers": 76202,
+   "attempts": 82018,
+   "estimated_rating": 1000
+  },
+  {
+   "id": "1636",
+   "title": "Coin Combinations II",
+   "url": "https://cses.fi/problemset/task/1636",
+   "section": "Dynamic Programming",
+   "solvers": 64653,
+   "attempts": 72500,
+   "estimated_rating": 1200
+  },
+  {
+   "id": "1637",
+   "title": "Removing Digits",
+   "url": "https://cses.fi/problemset/task/1637",
+   "section": "Dynamic Programming",
+   "solvers": 71907,
+   "attempts": 73300,
+   "estimated_rating": 1000
+  },
+  {
+   "id": "1638",
+   "title": "Grid Paths I",
+   "url": "https://cses.fi/problemset/task/1638",
+   "section": "Dynamic Programming",
+   "solvers": 67455,
+   "attempts": 69236,
+   "estimated_rating": 1100
+  },
+  {
+   "id": "1158",
+   "title": "Book Shop",
+   "url": "https://cses.fi/problemset/task/1158",
+   "section": "Dynamic Programming",
+   "solvers": 60944,
+   "attempts": 66520,
+   "estimated_rating": 1300
+  },
+  {
+   "id": "1746",
+   "title": "Array Description",
+   "url": "https://cses.fi/problemset/task/1746",
+   "section": "Dynamic Programming",
+   "solvers": 45134,
+   "attempts": 49633,
+   "estimated_rating": 1400
+  },
+  {
+   "id": "2413",
+   "title": "Counting Towers",
+   "url": "https://cses.fi/problemset/task/2413",
+   "section": "Dynamic Programming",
+   "solvers": 28298,
+   "attempts": 29829,
+   "estimated_rating": 1900
+  },
+  {
+   "id": "1639",
+   "title": "Edit Distance",
+   "url": "https://cses.fi/problemset/task/1639",
+   "section": "Dynamic Programming",
+   "solvers": 44793,
+   "attempts": 47092,
+   "estimated_rating": 1500
+  },
+  {
+   "id": "3403",
+   "title": "Longest Common Subsequence",
+   "url": "https://cses.fi/problemset/task/3403",
+   "section": "Dynamic Programming",
+   "solvers": 16805,
+   "attempts": 17341,
+   "estimated_rating": 2100
+  },
+  {
+   "id": "1744",
+   "title": "Rectangle Cutting",
+   "url": "https://cses.fi/problemset/task/1744",
+   "section": "Dynamic Programming",
+   "solvers": 36922,
+   "attempts": 40076,
+   "estimated_rating": 1600
+  },
+  {
+   "id": "3359",
+   "title": "Minimal Grid Path",
+   "url": "https://cses.fi/problemset/task/3359",
+   "section": "Dynamic Programming",
+   "solvers": 8006,
+   "attempts": 12911,
+   "estimated_rating": 2400
+  },
+  {
+   "id": "1745",
+   "title": "Money Sums",
+   "url": "https://cses.fi/problemset/task/1745",
+   "section": "Dynamic Programming",
+   "solvers": 43649,
+   "attempts": 45179,
+   "estimated_rating": 1500
+  },
+  {
+   "id": "1097",
+   "title": "Removal Game",
+   "url": "https://cses.fi/problemset/task/1097",
+   "section": "Dynamic Programming",
+   "solvers": 27319,
+   "attempts": 34887,
+   "estimated_rating": 1900
+  },
+  {
+   "id": "1093",
+   "title": "Two Sets II",
+   "url": "https://cses.fi/problemset/task/1093",
+   "section": "Dynamic Programming",
+   "solvers": 34465,
+   "attempts": 36781,
+   "estimated_rating": 1800
+  },
+  {
+   "id": "3314",
+   "title": "Mountain Range",
+   "url": "https://cses.fi/problemset/task/3314",
+   "section": "Dynamic Programming",
+   "solvers": 5555,
+   "attempts": 9222,
+   "estimated_rating": 2600
+  },
+  {
+   "id": "1145",
+   "title": "Increasing Subsequence",
+   "url": "https://cses.fi/problemset/task/1145",
+   "section": "Dynamic Programming",
+   "solvers": 35008,
+   "attempts": 39146,
+   "estimated_rating": 1700
+  },
+  {
+   "id": "1140",
+   "title": "Projects",
+   "url": "https://cses.fi/problemset/task/1140",
+   "section": "Dynamic Programming",
+   "solvers": 24779,
+   "attempts": 27448,
+   "estimated_rating": 2000
+  },
+  {
+   "id": "1653",
+   "title": "Elevator Rides",
+   "url": "https://cses.fi/problemset/task/1653",
+   "section": "Dynamic Programming",
+   "solvers": 16431,
+   "attempts": 20194,
+   "estimated_rating": 2200
+  },
+  {
+   "id": "2181",
+   "title": "Counting Tilings",
+   "url": "https://cses.fi/problemset/task/2181",
+   "section": "Dynamic Programming",
+   "solvers": 9628,
+   "attempts": 10386,
+   "estimated_rating": 2400
+  },
+  {
+   "id": "2220",
+   "title": "Counting Numbers",
+   "url": "https://cses.fi/problemset/task/2220",
+   "section": "Dynamic Programming",
+   "solvers": 14416,
+   "attempts": 15886,
+   "estimated_rating": 2300
+  },
+  {
+   "id": "1748",
+   "title": "Increasing Subsequence II",
+   "url": "https://cses.fi/problemset/task/1748",
+   "section": "Dynamic Programming",
+   "solvers": 6742,
+   "attempts": 7871,
+   "estimated_rating": 2500
+  },
+  {
+   "id": "1192",
+   "title": "Counting Rooms",
+   "url": "https://cses.fi/problemset/task/1192",
+   "section": "Graph Algorithms",
+   "solvers": 67237,
+   "attempts": 70319,
+   "estimated_rating": 800
+  },
+  {
+   "id": "1193",
+   "title": "Labyrinth",
+   "url": "https://cses.fi/problemset/task/1193",
+   "section": "Graph Algorithms",
+   "solvers": 47931,
+   "attempts": 56023,
+   "estimated_rating": 1000
+  },
+  {
+   "id": "1666",
+   "title": "Building Roads",
+   "url": "https://cses.fi/problemset/task/1666",
+   "section": "Graph Algorithms",
+   "solvers": 58870,
+   "attempts": 60798,
+   "estimated_rating": 900
+  },
+  {
+   "id": "1667",
+   "title": "Message Route",
+   "url": "https://cses.fi/problemset/task/1667",
+   "section": "Graph Algorithms",
+   "solvers": 51159,
+   "attempts": 52987,
+   "estimated_rating": 900
+  },
+  {
+   "id": "1668",
+   "title": "Building Teams",
+   "url": "https://cses.fi/problemset/task/1668",
+   "section": "Graph Algorithms",
+   "solvers": 48217,
+   "attempts": 50498,
+   "estimated_rating": 1000
+  },
+  {
+   "id": "1669",
+   "title": "Round Trip",
+   "url": "https://cses.fi/problemset/task/1669",
+   "section": "Graph Algorithms",
+   "solvers": 38228,
+   "attempts": 41251,
+   "estimated_rating": 1100
+  },
+  {
+   "id": "1194",
+   "title": "Monsters",
+   "url": "https://cses.fi/problemset/task/1194",
+   "section": "Graph Algorithms",
+   "solvers": 27382,
+   "attempts": 31457,
+   "estimated_rating": 1300
+  },
+  {
+   "id": "1671",
+   "title": "Shortest Routes I",
+   "url": "https://cses.fi/problemset/task/1671",
+   "section": "Graph Algorithms",
+   "solvers": 42388,
+   "attempts": 46108,
+   "estimated_rating": 1100
+  },
+  {
+   "id": "1672",
+   "title": "Shortest Routes II",
+   "url": "https://cses.fi/problemset/task/1672",
+   "section": "Graph Algorithms",
+   "solvers": 34103,
+   "attempts": 37785,
+   "estimated_rating": 1200
+  },
+  {
+   "id": "1673",
+   "title": "High Score",
+   "url": "https://cses.fi/problemset/task/1673",
+   "section": "Graph Algorithms",
+   "solvers": 22115,
+   "attempts": 29509,
+   "estimated_rating": 1500
+  },
+  {
+   "id": "1195",
+   "title": "Flight Discount",
+   "url": "https://cses.fi/problemset/task/1195",
+   "section": "Graph Algorithms",
+   "solvers": 28242,
+   "attempts": 32306,
+   "estimated_rating": 1300
+  },
+  {
+   "id": "1197",
+   "title": "Cycle Finding",
+   "url": "https://cses.fi/problemset/task/1197",
+   "section": "Graph Algorithms",
+   "solvers": 19956,
+   "attempts": 23699,
+   "estimated_rating": 1700
+  },
+  {
+   "id": "1196",
+   "title": "Flight Routes",
+   "url": "https://cses.fi/problemset/task/1196",
+   "section": "Graph Algorithms",
+   "solvers": 19402,
+   "attempts": 21336,
+   "estimated_rating": 1700
+  },
+  {
+   "id": "1678",
+   "title": "Round Trip II",
+   "url": "https://cses.fi/problemset/task/1678",
+   "section": "Graph Algorithms",
+   "solvers": 21523,
+   "attempts": 23848,
+   "estimated_rating": 1600
+  },
+  {
+   "id": "1679",
+   "title": "Course Schedule",
+   "url": "https://cses.fi/problemset/task/1679",
+   "section": "Graph Algorithms",
+   "solvers": 28529,
+   "attempts": 29898,
+   "estimated_rating": 1200
+  },
+  {
+   "id": "1680",
+   "title": "Longest Flight Route",
+   "url": "https://cses.fi/problemset/task/1680",
+   "section": "Graph Algorithms",
+   "solvers": 20941,
+   "attempts": 24986,
+   "estimated_rating": 1600
+  },
+  {
+   "id": "1681",
+   "title": "Game Routes",
+   "url": "https://cses.fi/problemset/task/1681",
+   "section": "Graph Algorithms",
+   "solvers": 22721,
+   "attempts": 24052,
+   "estimated_rating": 1400
+  },
+  {
+   "id": "1202",
+   "title": "Investigation",
+   "url": "https://cses.fi/problemset/task/1202",
+   "section": "Graph Algorithms",
+   "solvers": 17371,
+   "attempts": 18474,
+   "estimated_rating": 1800
+  },
+  {
+   "id": "1750",
+   "title": "Planets Queries I",
+   "url": "https://cses.fi/problemset/task/1750",
+   "section": "Graph Algorithms",
+   "solvers": 15077,
+   "attempts": 17281,
+   "estimated_rating": 1900
+  },
+  {
+   "id": "1160",
+   "title": "Planets Queries II",
+   "url": "https://cses.fi/problemset/task/1160",
+   "section": "Graph Algorithms",
+   "solvers": 5511,
+   "attempts": 6809,
+   "estimated_rating": 2400
+  },
+  {
+   "id": "1751",
+   "title": "Planets Cycles",
+   "url": "https://cses.fi/problemset/task/1751",
+   "section": "Graph Algorithms",
+   "solvers": 9103,
+   "attempts": 10019,
+   "estimated_rating": 2100
+  },
+  {
+   "id": "1675",
+   "title": "Road Reparation",
+   "url": "https://cses.fi/problemset/task/1675",
+   "section": "Graph Algorithms",
+   "solvers": 22347,
+   "attempts": 23179,
+   "estimated_rating": 1500
+  },
+  {
+   "id": "1676",
+   "title": "Road Construction",
+   "url": "https://cses.fi/problemset/task/1676",
+   "section": "Graph Algorithms",
+   "solvers": 24255,
+   "attempts": 24961,
+   "estimated_rating": 1400
+  },
+  {
+   "id": "1682",
+   "title": "Flight Routes Check",
+   "url": "https://cses.fi/problemset/task/1682",
+   "section": "Graph Algorithms",
+   "solvers": 19231,
+   "attempts": 20623,
+   "estimated_rating": 1800
+  },
+  {
+   "id": "1683",
+   "title": "Planets and Kingdoms",
+   "url": "https://cses.fi/problemset/task/1683",
+   "section": "Graph Algorithms",
+   "solvers": 15802,
+   "attempts": 16419,
+   "estimated_rating": 1900
+  },
+  {
+   "id": "1684",
+   "title": "Giant Pizza",
+   "url": "https://cses.fi/problemset/task/1684",
+   "section": "Graph Algorithms",
+   "solvers": 6667,
+   "attempts": 7267,
+   "estimated_rating": 2200
+  },
+  {
+   "id": "1686",
+   "title": "Coin Collector",
+   "url": "https://cses.fi/problemset/task/1686",
+   "section": "Graph Algorithms",
+   "solvers": 10539,
+   "attempts": 11498,
+   "estimated_rating": 2000
+  },
+  {
+   "id": "1691",
+   "title": "Mail Delivery",
+   "url": "https://cses.fi/problemset/task/1691",
+   "section": "Graph Algorithms",
+   "solvers": 8304,
+   "attempts": 8993,
+   "estimated_rating": 2100
+  },
+  {
+   "id": "1692",
+   "title": "De Bruijn Sequence",
+   "url": "https://cses.fi/problemset/task/1692",
+   "section": "Graph Algorithms",
+   "solvers": 4371,
+   "attempts": 4567,
+   "estimated_rating": 2500
+  },
+  {
+   "id": "1693",
+   "title": "Teleporters Path",
+   "url": "https://cses.fi/problemset/task/1693",
+   "section": "Graph Algorithms",
+   "solvers": 6422,
+   "attempts": 7186,
+   "estimated_rating": 2300
+  },
+  {
+   "id": "1690",
+   "title": "Hamiltonian Flights",
+   "url": "https://cses.fi/problemset/task/1690",
+   "section": "Graph Algorithms",
+   "solvers": 9929,
+   "attempts": 11181,
+   "estimated_rating": 2000
+  },
+  {
+   "id": "1689",
+   "title": "Knight's Tour",
+   "url": "https://cses.fi/problemset/task/1689",
+   "section": "Graph Algorithms",
+   "solvers": 3682,
+   "attempts": 4380,
+   "estimated_rating": 2600
+  },
+  {
+   "id": "1694",
+   "title": "Download Speed",
+   "url": "https://cses.fi/problemset/task/1694",
+   "section": "Graph Algorithms",
+   "solvers": 6428,
+   "attempts": 8283,
+   "estimated_rating": 2200
+  },
+  {
+   "id": "1695",
+   "title": "Police Chase",
+   "url": "https://cses.fi/problemset/task/1695",
+   "section": "Graph Algorithms",
+   "solvers": 5113,
+   "attempts": 5652,
+   "estimated_rating": 2400
+  },
+  {
+   "id": "1696",
+   "title": "School Dance",
+   "url": "https://cses.fi/problemset/task/1696",
+   "section": "Graph Algorithms",
+   "solvers": 5672,
+   "attempts": 5964,
+   "estimated_rating": 2300
+  },
+  {
+   "id": "1711",
+   "title": "Distinct Routes",
+   "url": "https://cses.fi/problemset/task/1711",
+   "section": "Graph Algorithms",
+   "solvers": 3974,
+   "attempts": 5046,
+   "estimated_rating": 2500
+  },
+  {
+   "id": "1646",
+   "title": "Static Range Sum Queries",
+   "url": "https://cses.fi/problemset/task/1646",
+   "section": "Range Queries",
+   "solvers": 47307,
+   "attempts": 49350,
+   "estimated_rating": 800
+  },
+  {
+   "id": "1647",
+   "title": "Static Range Minimum Queries",
+   "url": "https://cses.fi/problemset/task/1647",
+   "section": "Range Queries",
+   "solvers": 32389,
+   "attempts": 34634,
+   "estimated_rating": 1000
+  },
+  {
+   "id": "1648",
+   "title": "Dynamic Range Sum Queries",
+   "url": "https://cses.fi/problemset/task/1648",
+   "section": "Range Queries",
+   "solvers": 33817,
+   "attempts": 35230,
+   "estimated_rating": 900
+  },
+  {
+   "id": "1649",
+   "title": "Dynamic Range Minimum Queries",
+   "url": "https://cses.fi/problemset/task/1649",
+   "section": "Range Queries",
+   "solvers": 30473,
+   "attempts": 31161,
+   "estimated_rating": 1100
+  },
+  {
+   "id": "1650",
+   "title": "Range Xor Queries",
+   "url": "https://cses.fi/problemset/task/1650",
+   "section": "Range Queries",
+   "solvers": 31024,
+   "attempts": 31422,
+   "estimated_rating": 1000
+  },
+  {
+   "id": "1651",
+   "title": "Range Update Queries",
+   "url": "https://cses.fi/problemset/task/1651",
+   "section": "Range Queries",
+   "solvers": 25243,
+   "attempts": 26895,
+   "estimated_rating": 1300
+  },
+  {
+   "id": "1652",
+   "title": "Forest Queries",
+   "url": "https://cses.fi/problemset/task/1652",
+   "section": "Range Queries",
+   "solvers": 25906,
+   "attempts": 26776,
+   "estimated_rating": 1200
+  },
+  {
+   "id": "1143",
+   "title": "Hotel Queries",
+   "url": "https://cses.fi/problemset/task/1143",
+   "section": "Range Queries",
+   "solvers": 18427,
+   "attempts": 19405,
+   "estimated_rating": 1300
+  },
+  {
+   "id": "1749",
+   "title": "List Removals",
+   "url": "https://cses.fi/problemset/task/1749",
+   "section": "Range Queries",
+   "solvers": 15354,
+   "attempts": 16052,
+   "estimated_rating": 1400
+  },
+  {
+   "id": "1144",
+   "title": "Salary Queries",
+   "url": "https://cses.fi/problemset/task/1144",
+   "section": "Range Queries",
+   "solvers": 11976,
+   "attempts": 14675,
+   "estimated_rating": 1500
+  },
+  {
+   "id": "2166",
+   "title": "Prefix Sum Queries",
+   "url": "https://cses.fi/problemset/task/2166",
+   "section": "Range Queries",
+   "solvers": 9985,
+   "attempts": 10692,
+   "estimated_rating": 1600
+  },
+  {
+   "id": "2206",
+   "title": "Pizzeria Queries",
+   "url": "https://cses.fi/problemset/task/2206",
+   "section": "Range Queries",
+   "solvers": 8002,
+   "attempts": 8265,
+   "estimated_rating": 1800
+  },
+  {
+   "id": "3304",
+   "title": "Visible Buildings Queries",
+   "url": "https://cses.fi/problemset/task/3304",
+   "section": "Range Queries",
+   "solvers": 2621,
+   "attempts": 2830,
+   "estimated_rating": 2300
+  },
+  {
+   "id": "3163",
+   "title": "Range Interval Queries",
+   "url": "https://cses.fi/problemset/task/3163",
+   "section": "Range Queries",
+   "solvers": 1992,
+   "attempts": 2624,
+   "estimated_rating": 2400
+  },
+  {
+   "id": "1190",
+   "title": "Subarray Sum Queries",
+   "url": "https://cses.fi/problemset/task/1190",
+   "section": "Range Queries",
+   "solvers": 9172,
+   "attempts": 9860,
+   "estimated_rating": 1600
+  },
+  {
+   "id": "3226",
+   "title": "Subarray Sum Queries II",
+   "url": "https://cses.fi/problemset/task/3226",
+   "section": "Range Queries",
+   "solvers": 3028,
+   "attempts": 3113,
+   "estimated_rating": 2200
+  },
+  {
+   "id": "1734",
+   "title": "Distinct Values Queries",
+   "url": "https://cses.fi/problemset/task/1734",
+   "section": "Range Queries",
+   "solvers": 8688,
+   "attempts": 10460,
+   "estimated_rating": 1700
+  },
+  {
+   "id": "3356",
+   "title": "Distinct Values Queries II",
+   "url": "https://cses.fi/problemset/task/3356",
+   "section": "Range Queries",
+   "solvers": 1644,
+   "attempts": 1856,
+   "estimated_rating": 2500
+  },
+  {
+   "id": "2416",
+   "title": "Increasing Array Queries",
+   "url": "https://cses.fi/problemset/task/2416",
+   "section": "Range Queries",
+   "solvers": 3323,
+   "attempts": 3757,
+   "estimated_rating": 2200
+  },
+  {
+   "id": "1664",
+   "title": "Movie Festival Queries",
+   "url": "https://cses.fi/problemset/task/1664",
+   "section": "Range Queries",
+   "solvers": 1920,
+   "attempts": 2101,
+   "estimated_rating": 2500
+  },
+  {
+   "id": "1739",
+   "title": "Forest Queries II",
+   "url": "https://cses.fi/problemset/task/1739",
+   "section": "Range Queries",
+   "solvers": 5341,
+   "attempts": 5706,
+   "estimated_rating": 2000
+  },
+  {
+   "id": "1735",
+   "title": "Range Updates and Sums",
+   "url": "https://cses.fi/problemset/task/1735",
+   "section": "Range Queries",
+   "solvers": 7648,
+   "attempts": 8896,
+   "estimated_rating": 1800
+  },
+  {
+   "id": "1736",
+   "title": "Polynomial Queries",
+   "url": "https://cses.fi/problemset/task/1736",
+   "section": "Range Queries",
+   "solvers": 5587,
+   "attempts": 6465,
+   "estimated_rating": 1900
+  },
+  {
+   "id": "1737",
+   "title": "Range Queries and Copies",
+   "url": "https://cses.fi/problemset/task/1737",
+   "section": "Range Queries",
+   "solvers": 3972,
+   "attempts": 4217,
+   "estimated_rating": 2100
+  },
+  {
+   "id": "2184",
+   "title": "Missing Coin Sum Queries",
+   "url": "https://cses.fi/problemset/task/2184",
+   "section": "Range Queries",
+   "solvers": 995,
+   "attempts": 1335,
+   "estimated_rating": 2600
+  },
+  {
+   "id": "1674",
+   "title": "Subordinates",
+   "url": "https://cses.fi/problemset/task/1674",
+   "section": "Tree Algorithms",
+   "solvers": 38684,
+   "attempts": 41215,
+   "estimated_rating": 800
+  },
+  {
+   "id": "1130",
+   "title": "Tree Matching",
+   "url": "https://cses.fi/problemset/task/1130",
+   "section": "Tree Algorithms",
+   "solvers": 22562,
+   "attempts": 25863,
+   "estimated_rating": 1300
+  },
+  {
+   "id": "1131",
+   "title": "Tree Diameter",
+   "url": "https://cses.fi/problemset/task/1131",
+   "section": "Tree Algorithms",
+   "solvers": 31745,
+   "attempts": 33445,
+   "estimated_rating": 900
+  },
+  {
+   "id": "1132",
+   "title": "Tree Distances I",
+   "url": "https://cses.fi/problemset/task/1132",
+   "section": "Tree Algorithms",
+   "solvers": 24759,
+   "attempts": 26400,
+   "estimated_rating": 1000
+  },
+  {
+   "id": "1133",
+   "title": "Tree Distances II",
+   "url": "https://cses.fi/problemset/task/1133",
+   "section": "Tree Algorithms",
+   "solvers": 20195,
+   "attempts": 21057,
+   "estimated_rating": 1500
+  },
+  {
+   "id": "1687",
+   "title": "Company Queries I",
+   "url": "https://cses.fi/problemset/task/1687",
+   "section": "Tree Algorithms",
+   "solvers": 22716,
+   "attempts": 23799,
+   "estimated_rating": 1200
+  },
+  {
+   "id": "1688",
+   "title": "Company Queries II",
+   "url": "https://cses.fi/problemset/task/1688",
+   "section": "Tree Algorithms",
+   "solvers": 21237,
+   "attempts": 22249,
+   "estimated_rating": 1400
+  },
+  {
+   "id": "1135",
+   "title": "Distance Queries",
+   "url": "https://cses.fi/problemset/task/1135",
+   "section": "Tree Algorithms",
+   "solvers": 19111,
+   "attempts": 20377,
+   "estimated_rating": 1600
+  },
+  {
+   "id": "1136",
+   "title": "Counting Paths",
+   "url": "https://cses.fi/problemset/task/1136",
+   "section": "Tree Algorithms",
+   "solvers": 12170,
+   "attempts": 12811,
+   "estimated_rating": 1900
+  },
+  {
+   "id": "1137",
+   "title": "Subtree Queries",
+   "url": "https://cses.fi/problemset/task/1137",
+   "section": "Tree Algorithms",
+   "solvers": 14238,
+   "attempts": 15096,
+   "estimated_rating": 1800
+  },
+  {
+   "id": "1138",
+   "title": "Path Queries",
+   "url": "https://cses.fi/problemset/task/1138",
+   "section": "Tree Algorithms",
+   "solvers": 11522,
+   "attempts": 12123,
+   "estimated_rating": 2000
+  },
+  {
+   "id": "2134",
+   "title": "Path Queries II",
+   "url": "https://cses.fi/problemset/task/2134",
+   "section": "Tree Algorithms",
+   "solvers": 4875,
+   "attempts": 7047,
+   "estimated_rating": 2400
+  },
+  {
+   "id": "1139",
+   "title": "Distinct Colors",
+   "url": "https://cses.fi/problemset/task/1139",
+   "section": "Tree Algorithms",
+   "solvers": 11009,
+   "attempts": 12010,
+   "estimated_rating": 2100
+  },
+  {
+   "id": "2079",
+   "title": "Finding a Centroid",
+   "url": "https://cses.fi/problemset/task/2079",
+   "section": "Tree Algorithms",
+   "solvers": 8958,
+   "attempts": 9301,
+   "estimated_rating": 2200
+  },
+  {
+   "id": "2080",
+   "title": "Fixed-Length Paths I",
+   "url": "https://cses.fi/problemset/task/2080",
+   "section": "Tree Algorithms",
+   "solvers": 4572,
+   "attempts": 5675,
+   "estimated_rating": 2500
+  },
+  {
+   "id": "2081",
+   "title": "Fixed-Length Paths II",
+   "url": "https://cses.fi/problemset/task/2081",
+   "section": "Tree Algorithms",
+   "solvers": 2276,
+   "attempts": 3850,
+   "estimated_rating": 2600
+  },
+  {
+   "id": "2164",
+   "title": "Josephus Queries",
+   "url": "https://cses.fi/problemset/task/2164",
+   "section": "Mathematics",
+   "solvers": 6226,
+   "attempts": 7711,
+   "estimated_rating": 1400
+  },
+  {
+   "id": "1095",
+   "title": "Exponentiation",
+   "url": "https://cses.fi/problemset/task/1095",
+   "section": "Mathematics",
+   "solvers": 30044,
+   "attempts": 31937,
+   "estimated_rating": 800
+  },
+  {
+   "id": "1712",
+   "title": "Exponentiation II",
+   "url": "https://cses.fi/problemset/task/1712",
+   "section": "Mathematics",
+   "solvers": 20864,
+   "attempts": 24660,
+   "estimated_rating": 900
+  },
+  {
+   "id": "1713",
+   "title": "Counting Divisors",
+   "url": "https://cses.fi/problemset/task/1713",
+   "section": "Mathematics",
+   "solvers": 27638,
+   "attempts": 31056,
+   "estimated_rating": 900
+  },
+  {
+   "id": "1081",
+   "title": "Common Divisors",
+   "url": "https://cses.fi/problemset/task/1081",
+   "section": "Mathematics",
+   "solvers": 17678,
+   "attempts": 20305,
+   "estimated_rating": 1000
+  },
+  {
+   "id": "1082",
+   "title": "Sum of Divisors",
+   "url": "https://cses.fi/problemset/task/1082",
+   "section": "Mathematics",
+   "solvers": 10139,
+   "attempts": 14672,
+   "estimated_rating": 1200
+  },
+  {
+   "id": "2182",
+   "title": "Divisor Analysis",
+   "url": "https://cses.fi/problemset/task/2182",
+   "section": "Mathematics",
+   "solvers": 6931,
+   "attempts": 9092,
+   "estimated_rating": 1400
+  },
+  {
+   "id": "2185",
+   "title": "Prime Multiples",
+   "url": "https://cses.fi/problemset/task/2185",
+   "section": "Mathematics",
+   "solvers": 8095,
+   "attempts": 9322,
+   "estimated_rating": 1300
+  },
+  {
+   "id": "2417",
+   "title": "Counting Coprime Pairs",
+   "url": "https://cses.fi/problemset/task/2417",
+   "section": "Mathematics",
+   "solvers": 5372,
+   "attempts": 6149,
+   "estimated_rating": 1600
+  },
+  {
+   "id": "3396",
+   "title": "Next Prime",
+   "url": "https://cses.fi/problemset/task/3396",
+   "section": "Mathematics",
+   "solvers": 3060,
+   "attempts": 3466,
+   "estimated_rating": 2000
+  },
+  {
+   "id": "1079",
+   "title": "Binomial Coefficients",
+   "url": "https://cses.fi/problemset/task/1079",
+   "section": "Mathematics",
+   "solvers": 12982,
+   "attempts": 14295,
+   "estimated_rating": 1000
+  },
+  {
+   "id": "1715",
+   "title": "Creating Strings II",
+   "url": "https://cses.fi/problemset/task/1715",
+   "section": "Mathematics",
+   "solvers": 10701,
+   "attempts": 11255,
+   "estimated_rating": 1100
+  },
+  {
+   "id": "1716",
+   "title": "Distributing Apples",
+   "url": "https://cses.fi/problemset/task/1716",
+   "section": "Mathematics",
+   "solvers": 10238,
+   "attempts": 10977,
+   "estimated_rating": 1100
+  },
+  {
+   "id": "1717",
+   "title": "Christmas Party",
+   "url": "https://cses.fi/problemset/task/1717",
+   "section": "Mathematics",
+   "solvers": 8512,
+   "attempts": 9057,
+   "estimated_rating": 1200
+  },
+  {
+   "id": "3397",
+   "title": "Permutation Order",
+   "url": "https://cses.fi/problemset/task/3397",
+   "section": "Mathematics",
+   "solvers": 1486,
+   "attempts": 1523,
+   "estimated_rating": 2400
+  },
+  {
+   "id": "3398",
+   "title": "Permutation Rounds",
+   "url": "https://cses.fi/problemset/task/3398",
+   "section": "Mathematics",
+   "solvers": 2191,
+   "attempts": 2396,
+   "estimated_rating": 2300
+  },
+  {
+   "id": "2064",
+   "title": "Bracket Sequences I",
+   "url": "https://cses.fi/problemset/task/2064",
+   "section": "Mathematics",
+   "solvers": 5679,
+   "attempts": 6140,
+   "estimated_rating": 1500
+  },
+  {
+   "id": "2187",
+   "title": "Bracket Sequences II",
+   "url": "https://cses.fi/problemset/task/2187",
+   "section": "Mathematics",
+   "solvers": 3063,
+   "attempts": 3463,
+   "estimated_rating": 2000
+  },
+  {
+   "id": "2209",
+   "title": "Counting Necklaces",
+   "url": "https://cses.fi/problemset/task/2209",
+   "section": "Mathematics",
+   "solvers": 2784,
+   "attempts": 2997,
+   "estimated_rating": 2100
+  },
+  {
+   "id": "2210",
+   "title": "Counting Grids",
+   "url": "https://cses.fi/problemset/task/2210",
+   "section": "Mathematics",
+   "solvers": 2361,
+   "attempts": 2496,
+   "estimated_rating": 2200
+  },
+  {
+   "id": "1722",
+   "title": "Fibonacci Numbers",
+   "url": "https://cses.fi/problemset/task/1722",
+   "section": "Mathematics",
+   "solvers": 8503,
+   "attempts": 10536,
+   "estimated_rating": 1300
+  },
+  {
+   "id": "1096",
+   "title": "Throwing Dice",
+   "url": "https://cses.fi/problemset/task/1096",
+   "section": "Mathematics",
+   "solvers": 4465,
+   "attempts": 4816,
+   "estimated_rating": 1700
+  },
+  {
+   "id": "1723",
+   "title": "Graph Paths I",
+   "url": "https://cses.fi/problemset/task/1723",
+   "section": "Mathematics",
+   "solvers": 4348,
+   "attempts": 4621,
+   "estimated_rating": 1800
+  },
+  {
+   "id": "1724",
+   "title": "Graph Paths II",
+   "url": "https://cses.fi/problemset/task/1724",
+   "section": "Mathematics",
+   "solvers": 3652,
+   "attempts": 3813,
+   "estimated_rating": 1800
+  },
+  {
+   "id": "3154",
+   "title": "System of Linear Equations",
+   "url": "https://cses.fi/problemset/task/3154",
+   "section": "Mathematics",
+   "solvers": 746,
+   "attempts": 800,
+   "estimated_rating": 2600
+  },
+  {
+   "id": "3355",
+   "title": "Sum of Four Squares",
+   "url": "https://cses.fi/problemset/task/3355",
+   "section": "Mathematics",
+   "solvers": 1067,
+   "attempts": 1257,
+   "estimated_rating": 2500
+  },
+  {
+   "id": "3406",
+   "title": "Triangle Number Sums",
+   "url": "https://cses.fi/problemset/task/3406",
+   "section": "Mathematics",
+   "solvers": 941,
+   "attempts": 1109,
+   "estimated_rating": 2500
+  },
+  {
+   "id": "1725",
+   "title": "Dice Probability",
+   "url": "https://cses.fi/problemset/task/1725",
+   "section": "Mathematics",
+   "solvers": 3803,
+   "attempts": 4073,
+   "estimated_rating": 1800
+  },
+  {
+   "id": "1726",
+   "title": "Moving Robots",
+   "url": "https://cses.fi/problemset/task/1726",
+   "section": "Mathematics",
+   "solvers": 1996,
+   "attempts": 2096,
+   "estimated_rating": 2400
+  },
+  {
+   "id": "1727",
+   "title": "Candy Lottery",
+   "url": "https://cses.fi/problemset/task/1727",
+   "section": "Mathematics",
+   "solvers": 2164,
+   "attempts": 3833,
+   "estimated_rating": 2300
+  },
+  {
+   "id": "1728",
+   "title": "Inversion Probability",
+   "url": "https://cses.fi/problemset/task/1728",
+   "section": "Mathematics",
+   "solvers": 671,
+   "attempts": 2811,
+   "estimated_rating": 2600
+  },
+  {
+   "id": "1729",
+   "title": "Stick Game",
+   "url": "https://cses.fi/problemset/task/1729",
+   "section": "Mathematics",
+   "solvers": 4377,
+   "attempts": 4477,
+   "estimated_rating": 1700
+  },
+  {
+   "id": "1730",
+   "title": "Nim Game I",
+   "url": "https://cses.fi/problemset/task/1730",
+   "section": "Mathematics",
+   "solvers": 5830,
+   "attempts": 6038,
+   "estimated_rating": 1500
+  },
+  {
+   "id": "1098",
+   "title": "Nim Game II",
+   "url": "https://cses.fi/problemset/task/1098",
+   "section": "Mathematics",
+   "solvers": 4615,
+   "attempts": 4786,
+   "estimated_rating": 1600
+  },
+  {
+   "id": "1099",
+   "title": "Stair Game",
+   "url": "https://cses.fi/problemset/task/1099",
+   "section": "Mathematics",
+   "solvers": 3155,
+   "attempts": 3407,
+   "estimated_rating": 1900
+  },
+  {
+   "id": "2207",
+   "title": "Grundy's Game",
+   "url": "https://cses.fi/problemset/task/2207",
+   "section": "Mathematics",
+   "solvers": 2212,
+   "attempts": 2875,
+   "estimated_rating": 2200
+  },
+  {
+   "id": "2208",
+   "title": "Another Game",
+   "url": "https://cses.fi/problemset/task/2208",
+   "section": "Mathematics",
+   "solvers": 2501,
+   "attempts": 2677,
+   "estimated_rating": 2100
+  },
+  {
+   "id": "1731",
+   "title": "Word Combinations",
+   "url": "https://cses.fi/problemset/task/1731",
+   "section": "String Algorithms",
+   "solvers": 7577,
+   "attempts": 10610,
+   "estimated_rating": 1100
+  },
+  {
+   "id": "1753",
+   "title": "String Matching",
+   "url": "https://cses.fi/problemset/task/1753",
+   "section": "String Algorithms",
+   "solvers": 14323,
+   "attempts": 18824,
+   "estimated_rating": 800
+  },
+  {
+   "id": "1732",
+   "title": "Finding Borders",
+   "url": "https://cses.fi/problemset/task/1732",
+   "section": "String Algorithms",
+   "solvers": 10573,
+   "attempts": 11469,
+   "estimated_rating": 900
+  },
+  {
+   "id": "1733",
+   "title": "Finding Periods",
+   "url": "https://cses.fi/problemset/task/1733",
+   "section": "String Algorithms",
+   "solvers": 7608,
+   "attempts": 8516,
+   "estimated_rating": 1000
+  },
+  {
+   "id": "1110",
+   "title": "Minimal Rotation",
+   "url": "https://cses.fi/problemset/task/1110",
+   "section": "String Algorithms",
+   "solvers": 3810,
+   "attempts": 5478,
+   "estimated_rating": 1300
+  },
+  {
+   "id": "1111",
+   "title": "Longest Palindrome",
+   "url": "https://cses.fi/problemset/task/1111",
+   "section": "String Algorithms",
+   "solvers": 5562,
+   "attempts": 7143,
+   "estimated_rating": 1200
+  },
+  {
+   "id": "3138",
+   "title": "All Palindromes",
+   "url": "https://cses.fi/problemset/task/3138",
+   "section": "String Algorithms",
+   "solvers": 1135,
+   "attempts": 1259,
+   "estimated_rating": 2300
+  },
+  {
+   "id": "1112",
+   "title": "Required Substring",
+   "url": "https://cses.fi/problemset/task/1112",
+   "section": "String Algorithms",
+   "solvers": 2135,
+   "attempts": 3139,
+   "estimated_rating": 1800
+  },
+  {
+   "id": "2420",
+   "title": "Palindrome Queries",
+   "url": "https://cses.fi/problemset/task/2420",
+   "section": "String Algorithms",
+   "solvers": 2599,
+   "attempts": 2983,
+   "estimated_rating": 1300
+  },
+  {
+   "id": "2102",
+   "title": "Finding Patterns",
+   "url": "https://cses.fi/problemset/task/2102",
+   "section": "String Algorithms",
+   "solvers": 2529,
+   "attempts": 3444,
+   "estimated_rating": 1400
+  },
+  {
+   "id": "2103",
+   "title": "Counting Patterns",
+   "url": "https://cses.fi/problemset/task/2103",
+   "section": "String Algorithms",
+   "solvers": 2385,
+   "attempts": 2873,
+   "estimated_rating": 1600
+  },
+  {
+   "id": "2104",
+   "title": "Pattern Positions",
+   "url": "https://cses.fi/problemset/task/2104",
+   "section": "String Algorithms",
+   "solvers": 2023,
+   "attempts": 2408,
+   "estimated_rating": 2000
+  },
+  {
+   "id": "2105",
+   "title": "Distinct Substrings",
+   "url": "https://cses.fi/problemset/task/2105",
+   "section": "String Algorithms",
+   "solvers": 2246,
+   "attempts": 2641,
+   "estimated_rating": 1700
+  },
+  {
+   "id": "1149",
+   "title": "Distinct Subsequences",
+   "url": "https://cses.fi/problemset/task/1149",
+   "section": "String Algorithms",
+   "solvers": 1457,
+   "attempts": 1535,
+   "estimated_rating": 2200
+  },
+  {
+   "id": "2106",
+   "title": "Repeating Substring",
+   "url": "https://cses.fi/problemset/task/2106",
+   "section": "String Algorithms",
+   "solvers": 2403,
+   "attempts": 2738,
+   "estimated_rating": 1500
+  },
+  {
+   "id": "2107",
+   "title": "String Functions",
+   "url": "https://cses.fi/problemset/task/2107",
+   "section": "String Algorithms",
+   "solvers": 2108,
+   "attempts": 2202,
+   "estimated_rating": 1900
+  },
+  {
+   "id": "3225",
+   "title": "Inverse Suffix Array",
+   "url": "https://cses.fi/problemset/task/3225",
+   "section": "String Algorithms",
+   "solvers": 437,
+   "attempts": 494,
+   "estimated_rating": 2600
+  },
+  {
+   "id": "1113",
+   "title": "String Transform",
+   "url": "https://cses.fi/problemset/task/1113",
+   "section": "String Algorithms",
+   "solvers": 734,
+   "attempts": 862,
+   "estimated_rating": 2500
+  },
+  {
+   "id": "2108",
+   "title": "Substring Order I",
+   "url": "https://cses.fi/problemset/task/2108",
+   "section": "String Algorithms",
+   "solvers": 1535,
+   "attempts": 1684,
+   "estimated_rating": 2100
+  },
+  {
+   "id": "2109",
+   "title": "Substring Order II",
+   "url": "https://cses.fi/problemset/task/2109",
+   "section": "String Algorithms",
+   "solvers": 1040,
+   "attempts": 1318,
+   "estimated_rating": 2400
+  },
+  {
+   "id": "2110",
+   "title": "Substring Distribution",
+   "url": "https://cses.fi/problemset/task/2110",
+   "section": "String Algorithms",
+   "solvers": 1426,
+   "attempts": 1534,
+   "estimated_rating": 2200
+  },
+  {
+   "id": "2189",
+   "title": "Point Location Test",
+   "url": "https://cses.fi/problemset/task/2189",
+   "section": "Geometry",
+   "solvers": 9064,
+   "attempts": 10015,
+   "estimated_rating": 800
+  },
+  {
+   "id": "2190",
+   "title": "Line Segment Intersection",
+   "url": "https://cses.fi/problemset/task/2190",
+   "section": "Geometry",
+   "solvers": 5412,
+   "attempts": 6671,
+   "estimated_rating": 1000
+  },
+  {
+   "id": "2191",
+   "title": "Polygon Area",
+   "url": "https://cses.fi/problemset/task/2191",
+   "section": "Geometry",
+   "solvers": 6170,
+   "attempts": 6487,
+   "estimated_rating": 900
+  },
+  {
+   "id": "2192",
+   "title": "Point in Polygon",
+   "url": "https://cses.fi/problemset/task/2192",
+   "section": "Geometry",
+   "solvers": 3494,
+   "attempts": 4347,
+   "estimated_rating": 1300
+  },
+  {
+   "id": "2193",
+   "title": "Polygon Lattice Points",
+   "url": "https://cses.fi/problemset/task/2193",
+   "section": "Geometry",
+   "solvers": 2813,
+   "attempts": 2997,
+   "estimated_rating": 1400
+  },
+  {
+   "id": "2194",
+   "title": "Minimum Euclidean Distance",
+   "url": "https://cses.fi/problemset/task/2194",
+   "section": "Geometry",
+   "solvers": 2505,
+   "attempts": 3454,
+   "estimated_rating": 1500
+  },
+  {
+   "id": "2195",
+   "title": "Convex Hull",
+   "url": "https://cses.fi/problemset/task/2195",
+   "section": "Geometry",
+   "solvers": 4142,
+   "attempts": 4871,
+   "estimated_rating": 1200
+  },
+  {
+   "id": "3410",
+   "title": "Maximum Manhattan Distances",
+   "url": "https://cses.fi/problemset/task/3410",
+   "section": "Geometry",
+   "solvers": 1018,
+   "attempts": 1066,
+   "estimated_rating": 2000
+  },
+  {
+   "id": "3411",
+   "title": "All Manhattan Distances",
+   "url": "https://cses.fi/problemset/task/3411",
+   "section": "Geometry",
+   "solvers": 1048,
+   "attempts": 1153,
+   "estimated_rating": 1900
+  },
+  {
+   "id": "1740",
+   "title": "Intersection Points",
+   "url": "https://cses.fi/problemset/task/1740",
+   "section": "Geometry",
+   "solvers": 2491,
+   "attempts": 2681,
+   "estimated_rating": 1600
+  },
+  {
+   "id": "3427",
+   "title": "Line Segments Trace I",
+   "url": "https://cses.fi/problemset/task/3427",
+   "section": "Geometry",
+   "solvers": 549,
+   "attempts": 567,
+   "estimated_rating": 2200
+  },
+  {
+   "id": "3428",
+   "title": "Line Segments Trace II",
+   "url": "https://cses.fi/problemset/task/3428",
+   "section": "Geometry",
+   "solvers": 458,
+   "attempts": 479,
+   "estimated_rating": 2500
+  },
+  {
+   "id": "3429",
+   "title": "Lines and Queries I",
+   "url": "https://cses.fi/problemset/task/3429",
+   "section": "Geometry",
+   "solvers": 595,
+   "attempts": 622,
+   "estimated_rating": 2100
+  },
+  {
+   "id": "3430",
+   "title": "Lines and Queries II",
+   "url": "https://cses.fi/problemset/task/3430",
+   "section": "Geometry",
+   "solvers": 536,
+   "attempts": 557,
+   "estimated_rating": 2400
+  },
+  {
+   "id": "1741",
+   "title": "Area of Rectangles",
+   "url": "https://cses.fi/problemset/task/1741",
+   "section": "Geometry",
+   "solvers": 1483,
+   "attempts": 1642,
+   "estimated_rating": 1800
+  },
+  {
+   "id": "1742",
+   "title": "Robot Path",
+   "url": "https://cses.fi/problemset/task/1742",
+   "section": "Geometry",
+   "solvers": 414,
+   "attempts": 739,
+   "estimated_rating": 2600
+  },
+  {
+   "id": "1628",
+   "title": "Meet in the Middle",
+   "url": "https://cses.fi/problemset/task/1628",
+   "section": "Advanced Techniques",
+   "solvers": 8775,
+   "attempts": 11671,
+   "estimated_rating": 800
+  },
+  {
+   "id": "2136",
+   "title": "Hamming Distance",
+   "url": "https://cses.fi/problemset/task/2136",
+   "section": "Advanced Techniques",
+   "solvers": 3842,
+   "attempts": 4186,
+   "estimated_rating": 900
+  },
+  {
+   "id": "3360",
+   "title": "Corner Subgrid Check",
+   "url": "https://cses.fi/problemset/task/3360",
+   "section": "Advanced Techniques",
+   "solvers": 404,
+   "attempts": 796,
+   "estimated_rating": 2600
+  },
+  {
+   "id": "2137",
+   "title": "Corner Subgrid Count",
+   "url": "https://cses.fi/problemset/task/2137",
+   "section": "Advanced Techniques",
+   "solvers": 2584,
+   "attempts": 2943,
+   "estimated_rating": 1100
+  },
+  {
+   "id": "2138",
+   "title": "Reachable Nodes",
+   "url": "https://cses.fi/problemset/task/2138",
+   "section": "Advanced Techniques",
+   "solvers": 2735,
+   "attempts": 2925,
+   "estimated_rating": 1000
+  },
+  {
+   "id": "2143",
+   "title": "Reachability Queries",
+   "url": "https://cses.fi/problemset/task/2143",
+   "section": "Advanced Techniques",
+   "solvers": 1842,
+   "attempts": 2149,
+   "estimated_rating": 1500
+  },
+  {
+   "id": "2072",
+   "title": "Cut and Paste",
+   "url": "https://cses.fi/problemset/task/2072",
+   "section": "Advanced Techniques",
+   "solvers": 1913,
+   "attempts": 2101,
+   "estimated_rating": 1300
+  },
+  {
+   "id": "2073",
+   "title": "Substring Reversals",
+   "url": "https://cses.fi/problemset/task/2073",
+   "section": "Advanced Techniques",
+   "solvers": 1689,
+   "attempts": 1817,
+   "estimated_rating": 1600
+  },
+  {
+   "id": "2074",
+   "title": "Reversals and Sums",
+   "url": "https://cses.fi/problemset/task/2074",
+   "section": "Advanced Techniques",
+   "solvers": 1710,
+   "attempts": 1823,
+   "estimated_rating": 1600
+  },
+  {
+   "id": "2076",
+   "title": "Necessary Roads",
+   "url": "https://cses.fi/problemset/task/2076",
+   "section": "Advanced Techniques",
+   "solvers": 2549,
+   "attempts": 2611,
+   "estimated_rating": 1200
+  },
+  {
+   "id": "2077",
+   "title": "Necessary Cities",
+   "url": "https://cses.fi/problemset/task/2077",
+   "section": "Advanced Techniques",
+   "solvers": 2342,
+   "attempts": 2442,
+   "estimated_rating": 1300
+  },
+  {
+   "id": "2078",
+   "title": "Eulerian Subgraphs",
+   "url": "https://cses.fi/problemset/task/2078",
+   "section": "Advanced Techniques",
+   "solvers": 971,
+   "attempts": 1020,
+   "estimated_rating": 2500
+  },
+  {
+   "id": "2084",
+   "title": "Monster Game I",
+   "url": "https://cses.fi/problemset/task/2084",
+   "section": "Advanced Techniques",
+   "solvers": 1494,
+   "attempts": 1642,
+   "estimated_rating": 1700
+  },
+  {
+   "id": "2085",
+   "title": "Monster Game II",
+   "url": "https://cses.fi/problemset/task/2085",
+   "section": "Advanced Techniques",
+   "solvers": 1317,
+   "attempts": 1402,
+   "estimated_rating": 1800
+  },
+  {
+   "id": "2086",
+   "title": "Subarray Squares",
+   "url": "https://cses.fi/problemset/task/2086",
+   "section": "Advanced Techniques",
+   "solvers": 1859,
+   "attempts": 2140,
+   "estimated_rating": 1400
+  },
+  {
+   "id": "2087",
+   "title": "Houses and Schools",
+   "url": "https://cses.fi/problemset/task/2087",
+   "section": "Advanced Techniques",
+   "solvers": 999,
+   "attempts": 1173,
+   "estimated_rating": 2400
+  },
+  {
+   "id": "2088",
+   "title": "Knuth Division",
+   "url": "https://cses.fi/problemset/task/2088",
+   "section": "Advanced Techniques",
+   "solvers": 1193,
+   "attempts": 1333,
+   "estimated_rating": 2000
+  },
+  {
+   "id": "2111",
+   "title": "Apples and Bananas",
+   "url": "https://cses.fi/problemset/task/2111",
+   "section": "Advanced Techniques",
+   "solvers": 1423,
+   "attempts": 1528,
+   "estimated_rating": 1800
+  },
+  {
+   "id": "2112",
+   "title": "One Bit Positions",
+   "url": "https://cses.fi/problemset/task/2112",
+   "section": "Advanced Techniques",
+   "solvers": 1057,
+   "attempts": 1145,
+   "estimated_rating": 2200
+  },
+  {
+   "id": "2113",
+   "title": "Signal Processing",
+   "url": "https://cses.fi/problemset/task/2113",
+   "section": "Advanced Techniques",
+   "solvers": 1063,
+   "attempts": 1132,
+   "estimated_rating": 2200
+  },
+  {
+   "id": "2101",
+   "title": "New Roads Queries",
+   "url": "https://cses.fi/problemset/task/2101",
+   "section": "Advanced Techniques",
+   "solvers": 2783,
+   "attempts": 3310,
+   "estimated_rating": 1000
+  },
+  {
+   "id": "2133",
+   "title": "Dynamic Connectivity",
+   "url": "https://cses.fi/problemset/task/2133",
+   "section": "Advanced Techniques",
+   "solvers": 1282,
+   "attempts": 1425,
+   "estimated_rating": 1900
+  },
+  {
+   "id": "2121",
+   "title": "Parcel Delivery",
+   "url": "https://cses.fi/problemset/task/2121",
+   "section": "Advanced Techniques",
+   "solvers": 1021,
+   "attempts": 1107,
+   "estimated_rating": 2300
+  },
+  {
+   "id": "2129",
+   "title": "Task Assignment",
+   "url": "https://cses.fi/problemset/task/2129",
+   "section": "Advanced Techniques",
+   "solvers": 1180,
+   "attempts": 1267,
+   "estimated_rating": 2100
+  },
+  {
+   "id": "2130",
+   "title": "Distinct Routes II",
+   "url": "https://cses.fi/problemset/task/2130",
+   "section": "Advanced Techniques",
+   "solvers": 780,
+   "attempts": 873,
+   "estimated_rating": 2500
+  },
+  {
+   "id": "3220",
+   "title": "Sliding Window Sum",
+   "url": "https://cses.fi/problemset/task/3220",
+   "section": "Sliding Window Problems",
+   "solvers": 9071,
+   "attempts": 9366,
+   "estimated_rating": 1200
+  },
+  {
+   "id": "3221",
+   "title": "Sliding Window Minimum",
+   "url": "https://cses.fi/problemset/task/3221",
+   "section": "Sliding Window Problems",
+   "solvers": 6823,
+   "attempts": 7766,
+   "estimated_rating": 1300
+  },
+  {
+   "id": "3426",
+   "title": "Sliding Window Xor",
+   "url": "https://cses.fi/problemset/task/3426",
+   "section": "Sliding Window Problems",
+   "solvers": 6689,
+   "attempts": 6780,
+   "estimated_rating": 1500
+  },
+  {
+   "id": "3405",
+   "title": "Sliding Window Or",
+   "url": "https://cses.fi/problemset/task/3405",
+   "section": "Sliding Window Problems",
+   "solvers": 3051,
+   "attempts": 4963,
+   "estimated_rating": 2200
+  },
+  {
+   "id": "3222",
+   "title": "Sliding Window Distinct Values",
+   "url": "https://cses.fi/problemset/task/3222",
+   "section": "Sliding Window Problems",
+   "solvers": 4840,
+   "attempts": 5556,
+   "estimated_rating": 1700
+  },
+  {
+   "id": "3224",
+   "title": "Sliding Window Mode",
+   "url": "https://cses.fi/problemset/task/3224",
+   "section": "Sliding Window Problems",
+   "solvers": 3720,
+   "attempts": 3927,
+   "estimated_rating": 1900
+  },
+  {
+   "id": "3219",
+   "title": "Sliding Window Mex",
+   "url": "https://cses.fi/problemset/task/3219",
+   "section": "Sliding Window Problems",
+   "solvers": 3501,
+   "attempts": 3674,
+   "estimated_rating": 2100
+  },
+  {
+   "id": "1076",
+   "title": "Sliding Window Median",
+   "url": "https://cses.fi/problemset/task/1076",
+   "section": "Sliding Window Problems",
+   "solvers": 15773,
+   "attempts": 17891,
+   "estimated_rating": 800
+  },
+  {
+   "id": "1077",
+   "title": "Sliding Window Cost",
+   "url": "https://cses.fi/problemset/task/1077",
+   "section": "Sliding Window Problems",
+   "solvers": 10283,
+   "attempts": 11783,
+   "estimated_rating": 1000
+  },
+  {
+   "id": "3223",
+   "title": "Sliding Window Inversions",
+   "url": "https://cses.fi/problemset/task/3223",
+   "section": "Sliding Window Problems",
+   "solvers": 1936,
+   "attempts": 2042,
+   "estimated_rating": 2400
+  },
+  {
+   "id": "3227",
+   "title": "Sliding Window Advertisement",
+   "url": "https://cses.fi/problemset/task/3227",
+   "section": "Sliding Window Problems",
+   "solvers": 383,
+   "attempts": 584,
+   "estimated_rating": 2600
+  },
+  {
+   "id": "3112",
+   "title": "Hidden Integer",
+   "url": "https://cses.fi/problemset/task/3112",
+   "section": "Interactive Problems",
+   "solvers": 3200,
+   "attempts": 3345,
+   "estimated_rating": 800
+  },
+  {
+   "id": "3139",
+   "title": "Hidden Permutation",
+   "url": "https://cses.fi/problemset/task/3139",
+   "section": "Interactive Problems",
+   "solvers": 1450,
+   "attempts": 1664,
+   "estimated_rating": 1200
+  },
+  {
+   "id": "3305",
+   "title": "K-th Highest Score",
+   "url": "https://cses.fi/problemset/task/3305",
+   "section": "Interactive Problems",
+   "solvers": 674,
+   "attempts": 814,
+   "estimated_rating": 2200
+  },
+  {
+   "id": "3228",
+   "title": "Permuted Binary Strings",
+   "url": "https://cses.fi/problemset/task/3228",
+   "section": "Interactive Problems",
+   "solvers": 778,
+   "attempts": 797,
+   "estimated_rating": 1500
+  },
+  {
+   "id": "3273",
+   "title": "Colored Chairs",
+   "url": "https://cses.fi/problemset/task/3273",
+   "section": "Interactive Problems",
+   "solvers": 725,
+   "attempts": 769,
+   "estimated_rating": 1900
+  },
+  {
+   "id": "3140",
+   "title": "Inversion Sorting",
+   "url": "https://cses.fi/problemset/task/3140",
+   "section": "Interactive Problems",
+   "solvers": 437,
+   "attempts": 486,
+   "estimated_rating": 2600
+  },
+  {
+   "id": "1146",
+   "title": "Counting Bits",
+   "url": "https://cses.fi/problemset/task/1146",
+   "section": "Bitwise Operations",
+   "solvers": 6700,
+   "attempts": 8566,
+   "estimated_rating": 800
+  },
+  {
+   "id": "1655",
+   "title": "Maximum Xor Subarray",
+   "url": "https://cses.fi/problemset/task/1655",
+   "section": "Bitwise Operations",
+   "solvers": 3968,
+   "attempts": 4527,
+   "estimated_rating": 1000
+  },
+  {
+   "id": "3191",
+   "title": "Maximum Xor Subset",
+   "url": "https://cses.fi/problemset/task/3191",
+   "section": "Bitwise Operations",
+   "solvers": 1570,
+   "attempts": 1724,
+   "estimated_rating": 1500
+  },
+  {
+   "id": "3211",
+   "title": "Number of Subset Xors",
+   "url": "https://cses.fi/problemset/task/3211",
+   "section": "Bitwise Operations",
+   "solvers": 1367,
+   "attempts": 1398,
+   "estimated_rating": 1700
+  },
+  {
+   "id": "3192",
+   "title": "K Subset Xors",
+   "url": "https://cses.fi/problemset/task/3192",
+   "section": "Bitwise Operations",
+   "solvers": 719,
+   "attempts": 834,
+   "estimated_rating": 1900
+  },
+  {
+   "id": "3233",
+   "title": "All Subarray Xors",
+   "url": "https://cses.fi/problemset/task/3233",
+   "section": "Bitwise Operations",
+   "solvers": 432,
+   "attempts": 660,
+   "estimated_rating": 2400
+  },
+  {
+   "id": "2419",
+   "title": "Xor Pyramid Peak",
+   "url": "https://cses.fi/problemset/task/2419",
+   "section": "Bitwise Operations",
+   "solvers": 2618,
+   "attempts": 3111,
+   "estimated_rating": 1300
+  },
+  {
+   "id": "3194",
+   "title": "Xor Pyramid Diagonal",
+   "url": "https://cses.fi/problemset/task/3194",
+   "section": "Bitwise Operations",
+   "solvers": 498,
+   "attempts": 555,
+   "estimated_rating": 2200
+  },
+  {
+   "id": "3195",
+   "title": "Xor Pyramid Row",
+   "url": "https://cses.fi/problemset/task/3195",
+   "section": "Bitwise Operations",
+   "solvers": 429,
+   "attempts": 496,
+   "estimated_rating": 2600
+  },
+  {
+   "id": "1654",
+   "title": "SOS Bit Problem",
+   "url": "https://cses.fi/problemset/task/1654",
+   "section": "Bitwise Operations",
+   "solvers": 2748,
+   "attempts": 2905,
+   "estimated_rating": 1200
+  },
+  {
+   "id": "3141",
+   "title": "And Subset Count",
+   "url": "https://cses.fi/problemset/task/3141",
+   "section": "Bitwise Operations",
+   "solvers": 687,
+   "attempts": 713,
+   "estimated_rating": 2100
+  },
+  {
+   "id": "2214",
+   "title": "Inverse Inversions",
+   "url": "https://cses.fi/problemset/task/2214",
+   "section": "Construction Problems",
+   "solvers": 2235,
+   "attempts": 2385,
+   "estimated_rating": 800
+  },
+  {
+   "id": "2215",
+   "title": "Monotone Subsequences",
+   "url": "https://cses.fi/problemset/task/2215",
+   "section": "Construction Problems",
+   "solvers": 1354,
+   "attempts": 1596,
+   "estimated_rating": 1300
+  },
+  {
+   "id": "3422",
+   "title": "Third Permutation",
+   "url": "https://cses.fi/problemset/task/3422",
+   "section": "Construction Problems",
+   "solvers": 621,
+   "attempts": 760,
+   "estimated_rating": 1800
+  },
+  {
+   "id": "3423",
+   "title": "Permutation Prime Sums",
+   "url": "https://cses.fi/problemset/task/3423",
+   "section": "Construction Problems",
+   "solvers": 624,
+   "attempts": 666,
+   "estimated_rating": 1600
+  },
+  {
+   "id": "1697",
+   "title": "Chess Tournament",
+   "url": "https://cses.fi/problemset/task/1697",
+   "section": "Construction Problems",
+   "solvers": 1462,
+   "attempts": 1675,
+   "estimated_rating": 1100
+  },
+  {
+   "id": "3424",
+   "title": "Distinct Sums Grid",
+   "url": "https://cses.fi/problemset/task/3424",
+   "section": "Construction Problems",
+   "solvers": 236,
+   "attempts": 341,
+   "estimated_rating": 2300
+  },
+  {
+   "id": "2423",
+   "title": "Filling Trominos",
+   "url": "https://cses.fi/problemset/task/2423",
+   "section": "Construction Problems",
+   "solvers": 336,
+   "attempts": 563,
+   "estimated_rating": 2100
+  },
+  {
+   "id": "2418",
+   "title": "Grid Path Construction",
+   "url": "https://cses.fi/problemset/task/2418",
+   "section": "Construction Problems",
+   "solvers": 192,
+   "attempts": 524,
+   "estimated_rating": 2600
+  },
+  {
+   "id": "3303",
+   "title": "Nearest Shops",
+   "url": "https://cses.fi/problemset/task/3303",
+   "section": "Advanced Graph Problems",
+   "solvers": 1118,
+   "attempts": 1408,
+   "estimated_rating": 1400
+  },
+  {
+   "id": "1134",
+   "title": "Prüfer Code",
+   "url": "https://cses.fi/problemset/task/1134",
+   "section": "Advanced Graph Problems",
+   "solvers": 1826,
+   "attempts": 1950,
+   "estimated_rating": 1100
+  },
+  {
+   "id": "1702",
+   "title": "Tree Traversals",
+   "url": "https://cses.fi/problemset/task/1702",
+   "section": "Advanced Graph Problems",
+   "solvers": 1516,
+   "attempts": 1653,
+   "estimated_rating": 1200
+  },
+  {
+   "id": "1757",
+   "title": "Course Schedule II",
+   "url": "https://cses.fi/problemset/task/1757",
+   "section": "Advanced Graph Problems",
+   "solvers": 2581,
+   "attempts": 3571,
+   "estimated_rating": 900
+  },
+  {
+   "id": "1756",
+   "title": "Acyclic Graph Edges",
+   "url": "https://cses.fi/problemset/task/1756",
+   "section": "Advanced Graph Problems",
+   "solvers": 2589,
+   "attempts": 2739,
+   "estimated_rating": 900
+  },
+  {
+   "id": "2177",
+   "title": "Strongly Connected Edges",
+   "url": "https://cses.fi/problemset/task/2177",
+   "section": "Advanced Graph Problems",
+   "solvers": 1924,
+   "attempts": 2214,
+   "estimated_rating": 1000
+  },
+  {
+   "id": "2179",
+   "title": "Even Outdegree Edges",
+   "url": "https://cses.fi/problemset/task/2179",
+   "section": "Advanced Graph Problems",
+   "solvers": 1684,
+   "attempts": 1949,
+   "estimated_rating": 1100
+  },
+  {
+   "id": "1707",
+   "title": "Graph Girth",
+   "url": "https://cses.fi/problemset/task/1707",
+   "section": "Advanced Graph Problems",
+   "solvers": 4218,
+   "attempts": 4737,
+   "estimated_rating": 800
+  },
+  {
+   "id": "3357",
+   "title": "Fixed Length Walk Queries",
+   "url": "https://cses.fi/problemset/task/3357",
+   "section": "Advanced Graph Problems",
+   "solvers": 556,
+   "attempts": 609,
+   "estimated_rating": 2000
+  },
+  {
+   "id": "3111",
+   "title": "Transfer Speeds Sum",
+   "url": "https://cses.fi/problemset/task/3111",
+   "section": "Advanced Graph Problems",
+   "solvers": 619,
+   "attempts": 636,
+   "estimated_rating": 1900
+  },
+  {
+   "id": "3407",
+   "title": "MST Edge Check",
+   "url": "https://cses.fi/problemset/task/3407",
+   "section": "Advanced Graph Problems",
+   "solvers": 1013,
+   "attempts": 1091,
+   "estimated_rating": 1700
+  },
+  {
+   "id": "3408",
+   "title": "MST Edge Set Check",
+   "url": "https://cses.fi/problemset/task/3408",
+   "section": "Advanced Graph Problems",
+   "solvers": 428,
+   "attempts": 476,
+   "estimated_rating": 2300
+  },
+  {
+   "id": "3409",
+   "title": "MST Edge Cost",
+   "url": "https://cses.fi/problemset/task/3409",
+   "section": "Advanced Graph Problems",
+   "solvers": 595,
+   "attempts": 618,
+   "estimated_rating": 1900
+  },
+  {
+   "id": "1677",
+   "title": "Network Breakdown",
+   "url": "https://cses.fi/problemset/task/1677",
+   "section": "Advanced Graph Problems",
+   "solvers": 1445,
+   "attempts": 1561,
+   "estimated_rating": 1300
+  },
+  {
+   "id": "3114",
+   "title": "Tree Coin Collecting I",
+   "url": "https://cses.fi/problemset/task/3114",
+   "section": "Advanced Graph Problems",
+   "solvers": 527,
+   "attempts": 568,
+   "estimated_rating": 2100
+  },
+  {
+   "id": "3149",
+   "title": "Tree Coin Collecting II",
+   "url": "https://cses.fi/problemset/task/3149",
+   "section": "Advanced Graph Problems",
+   "solvers": 308,
+   "attempts": 348,
+   "estimated_rating": 2500
+  },
+  {
+   "id": "1700",
+   "title": "Tree Isomorphism I",
+   "url": "https://cses.fi/problemset/task/1700",
+   "section": "Advanced Graph Problems",
+   "solvers": 1310,
+   "attempts": 1539,
+   "estimated_rating": 1300
+  },
+  {
+   "id": "1701",
+   "title": "Tree Isomorphism II",
+   "url": "https://cses.fi/problemset/task/1701",
+   "section": "Advanced Graph Problems",
+   "solvers": 1095,
+   "attempts": 1245,
+   "estimated_rating": 1500
+  },
+  {
+   "id": "1699",
+   "title": "Flight Route Requests",
+   "url": "https://cses.fi/problemset/task/1699",
+   "section": "Advanced Graph Problems",
+   "solvers": 628,
+   "attempts": 772,
+   "estimated_rating": 1800
+  },
+  {
+   "id": "1703",
+   "title": "Critical Cities",
+   "url": "https://cses.fi/problemset/task/1703",
+   "section": "Advanced Graph Problems",
+   "solvers": 544,
+   "attempts": 803,
+   "estimated_rating": 2100
+  },
+  {
+   "id": "1203",
+   "title": "Visiting Cities",
+   "url": "https://cses.fi/problemset/task/1203",
+   "section": "Advanced Graph Problems",
+   "solvers": 824,
+   "attempts": 1060,
+   "estimated_rating": 1700
+  },
+  {
+   "id": "3308",
+   "title": "Graph Coloring",
+   "url": "https://cses.fi/problemset/task/3308",
+   "section": "Advanced Graph Problems",
+   "solvers": 345,
+   "attempts": 402,
+   "estimated_rating": 2500
+  },
+  {
+   "id": "3158",
+   "title": "Bus Companies",
+   "url": "https://cses.fi/problemset/task/3158",
+   "section": "Advanced Graph Problems",
+   "solvers": 397,
+   "attempts": 407,
+   "estimated_rating": 2400
+  },
+  {
+   "id": "3358",
+   "title": "Split into Two Paths",
+   "url": "https://cses.fi/problemset/task/3358",
+   "section": "Advanced Graph Problems",
+   "solvers": 160,
+   "attempts": 264,
+   "estimated_rating": 2600
+  },
+  {
+   "id": "1704",
+   "title": "Network Renovation",
+   "url": "https://cses.fi/problemset/task/1704",
+   "section": "Advanced Graph Problems",
+   "solvers": 1094,
+   "attempts": 1424,
+   "estimated_rating": 1500
+  },
+  {
+   "id": "1705",
+   "title": "Forbidden Cities",
+   "url": "https://cses.fi/problemset/task/1705",
+   "section": "Advanced Graph Problems",
+   "solvers": 1068,
+   "attempts": 1353,
+   "estimated_rating": 1600
+  },
+  {
+   "id": "1752",
+   "title": "Creating Offices",
+   "url": "https://cses.fi/problemset/task/1752",
+   "section": "Advanced Graph Problems",
+   "solvers": 508,
+   "attempts": 656,
+   "estimated_rating": 2200
+  },
+  {
+   "id": "1685",
+   "title": "New Flight Routes",
+   "url": "https://cses.fi/problemset/task/1685",
+   "section": "Advanced Graph Problems",
+   "solvers": 453,
+   "attempts": 1106,
+   "estimated_rating": 2300
+  },
+  {
+   "id": "3413",
+   "title": "Filled Subgrid Count I",
+   "url": "https://cses.fi/problemset/task/3413",
+   "section": "Counting Problems",
+   "solvers": 894,
+   "attempts": 992,
+   "estimated_rating": 1200
+  },
+  {
+   "id": "3414",
+   "title": "Filled Subgrid Count II",
+   "url": "https://cses.fi/problemset/task/3414",
+   "section": "Counting Problems",
+   "solvers": 487,
+   "attempts": 594,
+   "estimated_rating": 1400
+  },
+  {
+   "id": "3415",
+   "title": "All Letter Subgrid Count I",
+   "url": "https://cses.fi/problemset/task/3415",
+   "section": "Counting Problems",
+   "solvers": 285,
+   "attempts": 396,
+   "estimated_rating": 2000
+  },
+  {
+   "id": "3416",
+   "title": "All Letter Subgrid Count II",
+   "url": "https://cses.fi/problemset/task/3416",
+   "section": "Counting Problems",
+   "solvers": 179,
+   "attempts": 260,
+   "estimated_rating": 2100
+  },
+  {
+   "id": "3417",
+   "title": "Border Subgrid Count I",
+   "url": "https://cses.fi/problemset/task/3417",
+   "section": "Counting Problems",
+   "solvers": 145,
+   "attempts": 242,
+   "estimated_rating": 2600
+  },
+  {
+   "id": "3418",
+   "title": "Border Subgrid Count II",
+   "url": "https://cses.fi/problemset/task/3418",
+   "section": "Counting Problems",
+   "solvers": 162,
+   "attempts": 185,
+   "estimated_rating": 2500
+  },
+  {
+   "id": "3400",
+   "title": "Raab Game II",
+   "url": "https://cses.fi/problemset/task/3400",
+   "section": "Counting Problems",
+   "solvers": 171,
+   "attempts": 191,
+   "estimated_rating": 2400
+  },
+  {
+   "id": "1080",
+   "title": "Empty String",
+   "url": "https://cses.fi/problemset/task/1080",
+   "section": "Counting Problems",
+   "solvers": 2027,
+   "attempts": 2448,
+   "estimated_rating": 800
+  },
+  {
+   "id": "2229",
+   "title": "Permutation Inversions",
+   "url": "https://cses.fi/problemset/task/2229",
+   "section": "Counting Problems",
+   "solvers": 1181,
+   "attempts": 1298,
+   "estimated_rating": 900
+  },
+  {
+   "id": "2176",
+   "title": "Counting Bishops",
+   "url": "https://cses.fi/problemset/task/2176",
+   "section": "Counting Problems",
+   "solvers": 481,
+   "attempts": 533,
+   "estimated_rating": 1500
+  },
+  {
+   "id": "2228",
+   "title": "Counting Sequences",
+   "url": "https://cses.fi/problemset/task/2228",
+   "section": "Counting Problems",
+   "solvers": 815,
+   "attempts": 870,
+   "estimated_rating": 1300
+  },
+  {
+   "id": "1078",
+   "title": "Grid Paths II",
+   "url": "https://cses.fi/problemset/task/1078",
+   "section": "Counting Problems",
+   "solvers": 895,
+   "attempts": 1123,
+   "estimated_rating": 1100
+  },
+  {
+   "id": "1075",
+   "title": "Counting Permutations",
+   "url": "https://cses.fi/problemset/task/1075",
+   "section": "Counting Problems",
+   "solvers": 1036,
+   "attempts": 1161,
+   "estimated_rating": 1000
+  },
+  {
+   "id": "2429",
+   "title": "Grid Completion",
+   "url": "https://cses.fi/problemset/task/2429",
+   "section": "Counting Problems",
+   "solvers": 289,
+   "attempts": 357,
+   "estimated_rating": 1900
+  },
+  {
+   "id": "2421",
+   "title": "Counting Reorders",
+   "url": "https://cses.fi/problemset/task/2421",
+   "section": "Counting Problems",
+   "solvers": 324,
+   "attempts": 440,
+   "estimated_rating": 1600
+  },
+  {
+   "id": "3232",
+   "title": "Tournament Graph Distribution",
+   "url": "https://cses.fi/problemset/task/3232",
+   "section": "Counting Problems",
+   "solvers": 171,
+   "attempts": 182,
+   "estimated_rating": 2400
+  },
+  {
+   "id": "3157",
+   "title": "Collecting Numbers Distribution",
+   "url": "https://cses.fi/problemset/task/3157",
+   "section": "Counting Problems",
+   "solvers": 173,
+   "attempts": 181,
+   "estimated_rating": 2200
+  },
+  {
+   "id": "2415",
+   "title": "Functional Graph Distribution",
+   "url": "https://cses.fi/problemset/task/2415",
+   "section": "Counting Problems",
+   "solvers": 298,
+   "attempts": 361,
+   "estimated_rating": 1800
+  },
+  {
+   "id": "1087",
+   "title": "Shortest Subsequence",
+   "url": "https://cses.fi/problemset/task/1087",
+   "section": "Additional Problems I",
+   "solvers": 3407,
+   "attempts": 4413,
+   "estimated_rating": 900
+  },
+  {
+   "id": "3150",
+   "title": "Distinct Values Sum",
+   "url": "https://cses.fi/problemset/task/3150",
+   "section": "Additional Problems I",
+   "solvers": 969,
+   "attempts": 994,
+   "estimated_rating": 1300
+  },
+  {
+   "id": "3190",
+   "title": "Distinct Values Splits",
+   "url": "https://cses.fi/problemset/task/3190",
+   "section": "Additional Problems I",
+   "solvers": 684,
+   "attempts": 730,
+   "estimated_rating": 1700
+  },
+  {
+   "id": "1670",
+   "title": "Swap Game",
+   "url": "https://cses.fi/problemset/task/1670",
+   "section": "Additional Problems I",
+   "solvers": 2355,
+   "attempts": 2991,
+   "estimated_rating": 1100
+  },
+  {
+   "id": "3175",
+   "title": "Beautiful Permutation II",
+   "url": "https://cses.fi/problemset/task/3175",
+   "section": "Additional Problems I",
+   "solvers": 887,
+   "attempts": 1352,
+   "estimated_rating": 1500
+  },
+  {
+   "id": "2422",
+   "title": "Multiplication Table",
+   "url": "https://cses.fi/problemset/task/2422",
+   "section": "Additional Problems I",
+   "solvers": 8180,
+   "attempts": 9073,
+   "estimated_rating": 800
+  },
+  {
+   "id": "3151",
+   "title": "Bubble Sort Rounds I",
+   "url": "https://cses.fi/problemset/task/3151",
+   "section": "Additional Problems I",
+   "solvers": 633,
+   "attempts": 710,
+   "estimated_rating": 1800
+  },
+  {
+   "id": "3152",
+   "title": "Bubble Sort Rounds II",
+   "url": "https://cses.fi/problemset/task/3152",
+   "section": "Additional Problems I",
+   "solvers": 446,
+   "attempts": 490,
+   "estimated_rating": 1900
+  },
+  {
+   "id": "3306",
+   "title": "Nearest Campsites I",
+   "url": "https://cses.fi/problemset/task/3306",
+   "section": "Additional Problems I",
+   "solvers": 282,
+   "attempts": 324,
+   "estimated_rating": 2400
+  },
+  {
+   "id": "3307",
+   "title": "Nearest Campsites II",
+   "url": "https://cses.fi/problemset/task/3307",
+   "section": "Additional Problems I",
+   "solvers": 277,
+   "attempts": 298,
+   "estimated_rating": 2400
+  },
+  {
+   "id": "1142",
+   "title": "Advertisement",
+   "url": "https://cses.fi/problemset/task/1142",
+   "section": "Additional Problems I",
+   "solvers": 5177,
+   "attempts": 5465,
+   "estimated_rating": 900
+  },
+  {
+   "id": "2186",
+   "title": "Special Substrings",
+   "url": "https://cses.fi/problemset/task/2186",
+   "section": "Additional Problems I",
+   "solvers": 1138,
+   "attempts": 1245,
+   "estimated_rating": 1200
+  },
+  {
+   "id": "3169",
+   "title": "Counting LCM Arrays",
+   "url": "https://cses.fi/problemset/task/3169",
+   "section": "Additional Problems I",
+   "solvers": 432,
+   "attempts": 466,
+   "estimated_rating": 2000
+  },
+  {
+   "id": "3193",
+   "title": "Square Subsets",
+   "url": "https://cses.fi/problemset/task/3193",
+   "section": "Additional Problems I",
+   "solvers": 323,
+   "attempts": 356,
+   "estimated_rating": 2100
+  },
+  {
+   "id": "3294",
+   "title": "Subarray Sum Constraints",
+   "url": "https://cses.fi/problemset/task/3294",
+   "section": "Additional Problems I",
+   "solvers": 684,
+   "attempts": 723,
+   "estimated_rating": 1700
+  },
+  {
+   "id": "3213",
+   "title": "Water Containers Moves",
+   "url": "https://cses.fi/problemset/task/3213",
+   "section": "Additional Problems I",
+   "solvers": 271,
+   "attempts": 286,
+   "estimated_rating": 2500
+  },
+  {
+   "id": "3214",
+   "title": "Water Containers Queries",
+   "url": "https://cses.fi/problemset/task/3214",
+   "section": "Additional Problems I",
+   "solvers": 307,
+   "attempts": 320,
+   "estimated_rating": 2300
+  },
+  {
+   "id": "2425",
+   "title": "Stack Weights",
+   "url": "https://cses.fi/problemset/task/2425",
+   "section": "Additional Problems I",
+   "solvers": 688,
+   "attempts": 817,
+   "estimated_rating": 1600
+  },
+  {
+   "id": "3301",
+   "title": "Maximum Average Subarrays",
+   "url": "https://cses.fi/problemset/task/3301",
+   "section": "Additional Problems I",
+   "solvers": 259,
+   "attempts": 283,
+   "estimated_rating": 2500
+  },
+  {
+   "id": "3302",
+   "title": "Subsets with Fixed Average",
+   "url": "https://cses.fi/problemset/task/3302",
+   "section": "Additional Problems I",
+   "solvers": 307,
+   "attempts": 333,
+   "estimated_rating": 2300
+  },
+  {
+   "id": "3361",
+   "title": "Two Array Average",
+   "url": "https://cses.fi/problemset/task/3361",
+   "section": "Additional Problems I",
+   "solvers": 312,
+   "attempts": 344,
+   "estimated_rating": 2200
+  },
+  {
+   "id": "1747",
+   "title": "Pyramid Array",
+   "url": "https://cses.fi/problemset/task/1747",
+   "section": "Additional Problems I",
+   "solvers": 942,
+   "attempts": 1126,
+   "estimated_rating": 1400
+  },
+  {
+   "id": "3404",
+   "title": "Permutation Subsequence",
+   "url": "https://cses.fi/problemset/task/3404",
+   "section": "Additional Problems I",
+   "solvers": 357,
+   "attempts": 373,
+   "estimated_rating": 2000
+  },
+  {
+   "id": "1188",
+   "title": "Bit Inversions",
+   "url": "https://cses.fi/problemset/task/1188",
+   "section": "Additional Problems I",
+   "solvers": 2685,
+   "attempts": 3009,
+   "estimated_rating": 1000
+  },
+  {
+   "id": "1086",
+   "title": "Writing Numbers",
+   "url": "https://cses.fi/problemset/task/1086",
+   "section": "Additional Problems I",
+   "solvers": 848,
+   "attempts": 914,
+   "estimated_rating": 1500
+  },
+  {
+   "id": "2427",
+   "title": "Letter Pair Move Game",
+   "url": "https://cses.fi/problemset/task/2427",
+   "section": "Additional Problems I",
+   "solvers": 258,
+   "attempts": 347,
+   "estimated_rating": 2600
+  },
+  {
+   "id": "1147",
+   "title": "Maximum Building I",
+   "url": "https://cses.fi/problemset/task/1147",
+   "section": "Additional Problems I",
+   "solvers": 2405,
+   "attempts": 2511,
+   "estimated_rating": 1000
+  },
+  {
+   "id": "1162",
+   "title": "Sorting Methods",
+   "url": "https://cses.fi/problemset/task/1162",
+   "section": "Additional Problems I",
+   "solvers": 901,
+   "attempts": 958,
+   "estimated_rating": 1400
+  },
+  {
+   "id": "1191",
+   "title": "Cyclic Array",
+   "url": "https://cses.fi/problemset/task/1191",
+   "section": "Additional Problems I",
+   "solvers": 1466,
+   "attempts": 1647,
+   "estimated_rating": 1200
+  },
+  {
+   "id": "2414",
+   "title": "List of Sums",
+   "url": "https://cses.fi/problemset/task/2414",
+   "section": "Additional Problems I",
+   "solvers": 584,
+   "attempts": 747,
+   "estimated_rating": 1900
+  },
+  {
+   "id": "3215",
+   "title": "Bouncing Ball Steps",
+   "url": "https://cses.fi/problemset/task/3215",
+   "section": "Additional Problems II",
+   "solvers": 365,
+   "attempts": 400,
+   "estimated_rating": 1900
+  },
+  {
+   "id": "3216",
+   "title": "Bouncing Ball Cycle",
+   "url": "https://cses.fi/problemset/task/3216",
+   "section": "Additional Problems II",
+   "solvers": 161,
+   "attempts": 212,
+   "estimated_rating": 2500
+  },
+  {
+   "id": "3218",
+   "title": "Knight Moves Queries",
+   "url": "https://cses.fi/problemset/task/3218",
+   "section": "Additional Problems II",
+   "solvers": 193,
+   "attempts": 227,
+   "estimated_rating": 2400
+  },
+  {
+   "id": "3108",
+   "title": "K Subset Sums I",
+   "url": "https://cses.fi/problemset/task/3108",
+   "section": "Additional Problems II",
+   "solvers": 297,
+   "attempts": 361,
+   "estimated_rating": 2000
+  },
+  {
+   "id": "3109",
+   "title": "K Subset Sums II",
+   "url": "https://cses.fi/problemset/task/3109",
+   "section": "Additional Problems II",
+   "solvers": 179,
+   "attempts": 219,
+   "estimated_rating": 2500
+  },
+  {
+   "id": "2132",
+   "title": "Increasing Array II",
+   "url": "https://cses.fi/problemset/task/2132",
+   "section": "Additional Problems II",
+   "solvers": 964,
+   "attempts": 1096,
+   "estimated_rating": 1200
+  },
+  {
+   "id": "1189",
+   "title": "Food Division",
+   "url": "https://cses.fi/problemset/task/1189",
+   "section": "Additional Problems II",
+   "solvers": 612,
+   "attempts": 723,
+   "estimated_rating": 1400
+  },
+  {
+   "id": "1698",
+   "title": "Swap Round Sorting",
+   "url": "https://cses.fi/problemset/task/1698",
+   "section": "Additional Problems II",
+   "solvers": 475,
+   "attempts": 584,
+   "estimated_rating": 1700
+  },
+  {
+   "id": "2430",
+   "title": "Binary Subsequences",
+   "url": "https://cses.fi/problemset/task/2430",
+   "section": "Additional Problems II",
+   "solvers": 361,
+   "attempts": 503,
+   "estimated_rating": 1900
+  },
+  {
+   "id": "1706",
+   "title": "School Excursion",
+   "url": "https://cses.fi/problemset/task/1706",
+   "section": "Additional Problems II",
+   "solvers": 1591,
+   "attempts": 1685,
+   "estimated_rating": 900
+  },
+  {
+   "id": "1709",
+   "title": "Coin Grid",
+   "url": "https://cses.fi/problemset/task/1709",
+   "section": "Additional Problems II",
+   "solvers": 1106,
+   "attempts": 1268,
+   "estimated_rating": 1000
+  },
+  {
+   "id": "3312",
+   "title": "Grid Coloring II",
+   "url": "https://cses.fi/problemset/task/3312",
+   "section": "Additional Problems II",
+   "solvers": 204,
+   "attempts": 263,
+   "estimated_rating": 2300
+  },
+  {
+   "id": "2426",
+   "title": "Programmers and Artists",
+   "url": "https://cses.fi/problemset/task/2426",
+   "section": "Additional Problems II",
+   "solvers": 613,
+   "attempts": 831,
+   "estimated_rating": 1400
+  },
+  {
+   "id": "2174",
+   "title": "Removing Digits II",
+   "url": "https://cses.fi/problemset/task/2174",
+   "section": "Additional Problems II",
+   "solvers": 264,
+   "attempts": 544,
+   "estimated_rating": 2000
+  },
+  {
+   "id": "2180",
+   "title": "Coin Arrangement",
+   "url": "https://cses.fi/problemset/task/2180",
+   "section": "Additional Problems II",
+   "solvers": 408,
+   "attempts": 533,
+   "estimated_rating": 1800
+  },
+  {
+   "id": "3159",
+   "title": "Replace with Difference",
+   "url": "https://cses.fi/problemset/task/3159",
+   "section": "Additional Problems II",
+   "solvers": 204,
+   "attempts": 238,
+   "estimated_rating": 2300
+  },
+  {
+   "id": "2432",
+   "title": "Grid Puzzle I",
+   "url": "https://cses.fi/problemset/task/2432",
+   "section": "Additional Problems II",
+   "solvers": 650,
+   "attempts": 710,
+   "estimated_rating": 1200
+  },
+  {
+   "id": "2131",
+   "title": "Grid Puzzle II",
+   "url": "https://cses.fi/problemset/task/2131",
+   "section": "Additional Problems II",
+   "solvers": 637,
+   "attempts": 692,
+   "estimated_rating": 1300
+  },
+  {
+   "id": "2115",
+   "title": "Bit Substrings",
+   "url": "https://cses.fi/problemset/task/2115",
+   "section": "Additional Problems II",
+   "solvers": 478,
+   "attempts": 572,
+   "estimated_rating": 1600
+  },
+  {
+   "id": "2075",
+   "title": "Reversal Sorting",
+   "url": "https://cses.fi/problemset/task/2075",
+   "section": "Additional Problems II",
+   "solvers": 425,
+   "attempts": 507,
+   "estimated_rating": 1700
+  },
+  {
+   "id": "1159",
+   "title": "Book Shop II",
+   "url": "https://cses.fi/problemset/task/1159",
+   "section": "Additional Problems II",
+   "solvers": 1521,
+   "attempts": 1727,
+   "estimated_rating": 1000
+  },
+  {
+   "id": "3161",
+   "title": "GCD Subsets",
+   "url": "https://cses.fi/problemset/task/3161",
+   "section": "Additional Problems II",
+   "solvers": 583,
+   "attempts": 600,
+   "estimated_rating": 1500
+  },
+  {
+   "id": "3402",
+   "title": "Minimum Cost Pairs",
+   "url": "https://cses.fi/problemset/task/3402",
+   "section": "Additional Problems II",
+   "solvers": 207,
+   "attempts": 254,
+   "estimated_rating": 2200
+  },
+  {
+   "id": "3425",
+   "title": "Same Sum Subsets",
+   "url": "https://cses.fi/problemset/task/3425",
+   "section": "Additional Problems II",
+   "solvers": 184,
+   "attempts": 338,
+   "estimated_rating": 2400
+  },
+  {
+   "id": "1157",
+   "title": "Mex Grid Queries",
+   "url": "https://cses.fi/problemset/task/1157",
+   "section": "Additional Problems II",
+   "solvers": 971,
+   "attempts": 1130,
+   "estimated_rating": 1100
+  },
+  {
+   "id": "1148",
+   "title": "Maximum Building II",
+   "url": "https://cses.fi/problemset/task/1148",
+   "section": "Additional Problems II",
+   "solvers": 524,
+   "attempts": 635,
+   "estimated_rating": 1500
+  },
+  {
+   "id": "1161",
+   "title": "Stick Divisions",
+   "url": "https://cses.fi/problemset/task/1161",
+   "section": "Additional Problems II",
+   "solvers": 4327,
+   "attempts": 5029,
+   "estimated_rating": 800
+  },
+  {
+   "id": "3401",
+   "title": "Stick Difference",
+   "url": "https://cses.fi/problemset/task/3401",
+   "section": "Additional Problems II",
+   "solvers": 128,
+   "attempts": 372,
+   "estimated_rating": 2600
+  },
+  {
+   "id": "1665",
+   "title": "Coding Company",
+   "url": "https://cses.fi/problemset/task/1665",
+   "section": "Additional Problems II",
+   "solvers": 1729,
+   "attempts": 2243,
+   "estimated_rating": 900
+  },
+  {
+   "id": "2402",
+   "title": "Two Stacks Sorting",
+   "url": "https://cses.fi/problemset/task/2402",
+   "section": "Additional Problems II",
+   "solvers": 238,
+   "attempts": 697,
+   "estimated_rating": 2100
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+# CP Coach configuration. Every tunable number used by analysis / recommender lives here.
+database_path: cp_coach.db
+
+codeforces:
+  base_url: https://codeforces.com/api
+  min_request_interval_seconds: 2.0   # CF asks for ~1 request per 2 s
+  max_retries: 4
+  backoff_base_seconds: 2.0
+  timeout_seconds: 30
+
+cache:
+  problemset_hours: 24
+  user_minutes: 30
+
+cses:
+  problemset_url: https://cses.fi/problemset/
+  user_stats_url: https://cses.fi/problemset/user/{user_id}/
+  refresh_min_days: 7
+  min_rating: 800
+  max_rating: 2600
+  rating_span: 1800
+
+analysis:
+  weights:
+    gap: 0.35       # g_t
+    fail: 0.25      # f_t
+    rating: 0.25    # h_t
+    recency: 0.15   # d_t
+  recency_days: 30
+  unrated_rating: 800
+  min_tag_share: 0.02
+  ignore_tags: ["*special"]
+  thresholds:
+    weak: 0.55
+    developing: 0.35
+
+recommender:
+  cf_band: [-100, 300]          # relative to r
+  cses_band: [-300, 300]
+  stretch_zone: [100, 200]      # +bonus if rating in [r+100, r+200]
+  stretch_bonus: 0.1
+  many_tags_threshold: 3
+  many_tags_penalty: 0.2
+  quality_weight: 0.08          # small bonus for well-solved (well-tested, educational) problems
+  ladder_per_rung: 40
+  stretch_problem_band: [200, 300]
+  recent_contest_years: 3
+  no_repeat_days: 14
+  daily_cses: 2
+  daily_cf: 2
+  daily_stretch: 1
+  learn_min: 3
+  learn_max: 5
+  apply_count: 10
+  unlock_after_learn_solved: 3
+  beginner_cf_band: [800, 1000]
+  beginner_cses_sections: ["Introductory Problems", "Sorting and Searching"]

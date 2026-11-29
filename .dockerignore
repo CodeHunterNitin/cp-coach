@@ -1,0 +1,7 @@
+.git
+.venv
+**/__pycache__
+**/.pytest_cache
+backend/cp_coach.db
+frontend/node_modules
+frontend/dist

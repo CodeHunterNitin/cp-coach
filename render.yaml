@@ -1,0 +1,14 @@
+# Render Blueprint: New + > Blueprint > pick this repo. Free plan, one web service.
+services:
+  - type: web
+    name: cp-coach
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      # Paste your free Neon Postgres connection string here when Render asks.
+      # Leave it empty to use SQLite (works, but CSES ticks and history reset whenever the app restarts).
+      - key: DATABASE_URL
+        sync: false
